@@ -223,14 +223,6 @@
         "url": "https://eth.blockrazor.xyz/maxbackrun"
       },
       {
-        "tracking": "none",
-        "url": "https://0xrpc.io/eth"
-      },
-      {
-        "tracking": "none",
-        "url": "wss://0xrpc.io/eth"
-      },
-      {
         "tracking": "limited",
         "url": "https://rpc.owlracle.info/eth/70d38ce1826c4a60bb2a8e05a6c8b20f"
       },
@@ -326,7 +318,7 @@
     ],
     "shortName": "eth",
     "slip44": 60,
-    "tvl": 79643400032.46054
+    "tvl": 74058106550.64998
   },
   "10": {
     "chain": "ETH",
@@ -502,7 +494,7 @@
       }
     ],
     "shortName": "oeth",
-    "tvl": 1021862489.3538554
+    "tvl": 1042591328.9116778
   },
   "100": {
     "chain": "GNO",
@@ -578,10 +570,6 @@
       },
       {
         "tracking": "none",
-        "url": "https://endpoints.omniatech.io/v1/gnosis/mainnet/public"
-      },
-      {
-        "tracking": "none",
         "url": "https://gnosis-rpc.publicnode.com"
       },
       {
@@ -637,7 +625,7 @@
     ],
     "shortName": "gno",
     "slip44": 700,
-    "tvl": 137156398.73151994
+    "tvl": 125235966.49225554
   },
   "1000": {
     "chain": "GTON",
@@ -715,7 +703,7 @@
       }
     ],
     "shortName": "smartbch",
-    "tvl": 38440.14822218646
+    "tvl": 38442.768699768436
   },
   "100000": {
     "chain": "QuarkChain",
@@ -1238,13 +1226,7 @@
   "100010": {
     "chain": "VeChain",
     "chainId": 100010,
-    "explorers": [
-      {
-        "name": "VeChain Explorer",
-        "standard": "none",
-        "url": "https://explore-testnet.vechain.org"
-      }
-    ],
+    "explorers": [],
     "faucets": [
       "https://faucet.vecha.in"
     ],
@@ -1257,11 +1239,7 @@
       "symbol": "VET"
     },
     "networkId": 100010,
-    "rpc": [
-      {
-        "url": "https://rpc-testnet.vechain.energy"
-      }
-    ],
+    "rpc": [],
     "shortName": "vechain-testnet",
     "slip44": 1,
     "tvl": 0
@@ -1323,6 +1301,39 @@
       }
     ],
     "shortName": "qkc-l2"
+  },
+  "10002": {
+    "chain": "DMX",
+    "chainId": 10002,
+    "explorers": [
+      {
+        "name": "DaimoX Explorer",
+        "standard": "EIP3091",
+        "url": "https://explorer.daimox.network"
+      }
+    ],
+    "faucets": [],
+    "features": [
+      {
+        "name": "EIP155"
+      }
+    ],
+    "icon": "daimox",
+    "infoURL": "https://daimox.network",
+    "isTestnet": false,
+    "name": "DaimoX One",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "Daimo",
+      "symbol": "DMX"
+    },
+    "networkId": 10002,
+    "rpc": [
+      {
+        "url": "https://api.daimox.network/rpc"
+      }
+    ],
+    "shortName": "daimox"
   },
   "100021": {
     "chain": "ETH",
@@ -2004,7 +2015,7 @@
     ],
     "shortName": "joct",
     "slip44": 1,
-    "tvl": 9.98585390771733
+    "tvl": 12.56655359231081
   },
   "10085": {
     "chain": "Volcano",
@@ -2148,7 +2159,7 @@
       }
     ],
     "shortName": "GateLayer",
-    "tvl": 2452521.645905966
+    "tvl": 2415402.612941262
   },
   "1009": {
     "chain": "Jumbo",
@@ -2480,9 +2491,9 @@
     "explorers": [],
     "faucets": [],
     "icon": "xitcoin",
-    "infoURL": "https://xitcoin.gitbook.io/guide/",
+    "infoURL": "https://xitcoin.com/chain/",
     "isTestnet": false,
-    "name": "Xitcoin",
+    "name": "Xitchain",
     "nativeCurrency": {
       "decimals": 18,
       "name": "Xitcoin",
@@ -2498,18 +2509,18 @@
     "chainId": 101089,
     "explorers": [
       {
-        "name": "Xitcoin Testnet Explorer",
+        "name": "Xitchain Testnet Explorer",
         "standard": "EIP3091",
-        "url": "https://evm-explorer-testnet.xitcoin.org"
+        "url": "https://evm-explorer-testnet.xitchain.com"
       }
     ],
     "faucets": [
-      "https://faucet-testnet.xitcoin.org/"
+      "https://faucet-testnet.xitchain.com/"
     ],
     "icon": "xitcoin",
-    "infoURL": "https://xitcoin.gitbook.io/guide/",
+    "infoURL": "https://xitcoin.com/chain/",
     "isTestnet": true,
-    "name": "Xitcoin Testnet",
+    "name": "Xitchain Testnet",
     "nativeCurrency": {
       "decimals": 18,
       "name": "Xitcoin",
@@ -2519,9 +2530,6 @@
     "rpc": [
       {
         "url": "https://evm-rpc-testnet.xitchain.com"
-      },
-      {
-        "url": "https://evm-rpc-testnet.xitcoin.org"
       }
     ],
     "shortName": "xtct",
@@ -2868,7 +2876,7 @@
     ],
     "shortName": "mon-testnet",
     "slip44": 1,
-    "tvl": 1522058879.3556137
+    "tvl": 1311767366.9090893
   },
   "1015": {
     "chain": "PHASE",
@@ -3651,9 +3659,6 @@
         "url": "https://seoul.worldland.foundation"
       },
       {
-        "url": "https://seoul2.worldland.foundation"
-      },
-      {
         "tracking": "yes",
         "url": "https://103.rpc.thirdweb.com"
       }
@@ -3696,7 +3701,7 @@
       }
     ],
     "shortName": "cfx",
-    "tvl": 7032109.3125807075
+    "tvl": 6953211.844799837
   },
   "103090": {
     "chain": "crystal",
@@ -4267,7 +4272,7 @@
       }
     ],
     "shortName": "xertra",
-    "tvl": 1583126.6302793026
+    "tvl": 1410855.6773043694
   },
   "105363": {
     "chain": "ETH",
@@ -4347,7 +4352,7 @@
       }
     ],
     "shortName": "vlx",
-    "tvl": 107576.79386667156
+    "tvl": 71168.75619504889
   },
   "1062": {
     "chain": "BIGHIVE",
@@ -4557,7 +4562,7 @@
     ],
     "shortName": "iotaevm-testnet",
     "title": "IOTA EVM Testnet",
-    "tvl": 271089.63757378614
+    "tvl": 226050.33819412944
   },
   "10777": {
     "chain": "LIMO",
@@ -5016,7 +5021,7 @@
       }
     ],
     "shortName": "metis-andromeda",
-    "tvl": 2328496.7162205246
+    "tvl": 2175818.6877818624
   },
   "108801": {
     "chain": "BRO",
@@ -5506,26 +5511,39 @@
     "slip44": 916
   },
   "110": {
-    "chain": "XPR",
+    "chain": "SWISS",
     "chainId": 110,
-    "faucets": [],
-    "infoURL": "https://protonchain.com",
-    "isTestnet": true,
-    "name": "Proton Testnet",
-    "nativeCurrency": {
-      "decimals": 4,
-      "name": "Proton",
-      "symbol": "XPR"
-    },
-    "networkId": 110,
-    "rpc": [
+    "explorers": [
       {
-        "url": "https://protontestnet.greymass.com"
+        "name": "Explorer",
+        "standard": "EIP3091",
+        "url": "https://explorer.ledger.swiss"
       }
     ],
-    "shortName": "xpr",
-    "slip44": 1,
-    "tvl": 0
+    "faucets": [],
+    "features": [
+      {
+        "name": "EIP155"
+      }
+    ],
+    "infoURL": "https://ledger.swiss",
+    "isTestnet": false,
+    "name": "SwissLedger",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "SWISS",
+      "symbol": "SWISS"
+    },
+    "networkId": 110,
+    "redFlags": [
+      "reusedChainId"
+    ],
+    "rpc": [
+      {
+        "url": "https://swiss-ledger-rpc.noku.io"
+      }
+    ],
+    "shortName": "swissledger"
   },
   "1100": {
     "chain": "Dymension",
@@ -5595,7 +5613,7 @@
       }
     ],
     "shortName": "dymension",
-    "tvl": 142244.89121781595
+    "tvl": 157873.35735235715
   },
   "11000": {
     "chain": "KB",
@@ -6145,7 +6163,7 @@
     ],
     "shortName": "shapesep",
     "slip44": 1,
-    "tvl": 174494.32229181594
+    "tvl": 157108.301195611
   },
   "110110": {
     "chain": "MARS",
@@ -6949,7 +6967,7 @@
       }
     ],
     "shortName": "abstract-sepolia",
-    "tvl": 2181218.1062523522
+    "tvl": 1930380.2321873326
   },
   "1113": {
     "chain": "BSQ",
@@ -7071,7 +7089,7 @@
       }
     ],
     "shortName": "celo-sep",
-    "tvl": 14779377.225382833
+    "tvl": 14370051.644739736
   },
   "111451": {
     "chain": "EGC",
@@ -7201,7 +7219,7 @@
     ],
     "shortName": "tcore",
     "slip44": 1,
-    "tvl": 1769054.572884319
+    "tvl": 1196519.111515747
   },
   "11155111": {
     "chain": "ETH",
@@ -7287,14 +7305,6 @@
         "url": "wss://eth-testnet.4everland.org/ws/v1/37fa9972c1b1cd5fab542c7bdd4cde2f"
       },
       {
-        "tracking": "none",
-        "url": "https://0xrpc.io/sep"
-      },
-      {
-        "tracking": "none",
-        "url": "wss://0xrpc.io/sep"
-      },
-      {
         "tracking": "limited",
         "url": "https://rpc.owlracle.info/sepolia/70d38ce1826c4a60bb2a8e05a6c8b20f"
       },
@@ -7349,7 +7359,7 @@
     "shortName": "sep",
     "slip44": 1,
     "title": "Ethereum Testnet Sepolia",
-    "tvl": 79643400032.46054
+    "tvl": 74058106550.64998
   },
   "111551119090": {
     "chain": "ETH",
@@ -7458,7 +7468,7 @@
     ],
     "shortName": "opsep",
     "slip44": 1,
-    "tvl": 1021862489.3538554
+    "tvl": 1042591328.9116778
   },
   "111557560": {
     "chain": "Cyber",
@@ -7509,7 +7519,7 @@
       }
     ],
     "shortName": "cysep",
-    "tvl": 671237.389170879
+    "tvl": 597843.6036610095
   },
   "11155931": {
     "chain": "ETH",
@@ -7575,6 +7585,11 @@
         "name": "Core Scan",
         "standard": "EIP3091",
         "url": "https://scan.coredao.org"
+      },
+      {
+        "name": "Codex Scan",
+        "standard": "EIP3091",
+        "url": "https://scan.codex.io/core"
       }
     ],
     "faucets": [],
@@ -7639,7 +7654,7 @@
       }
     ],
     "shortName": "core",
-    "tvl": 1769054.572884319
+    "tvl": 1196519.111515747
   },
   "11166111": {
     "chain": "R0AR",
@@ -8066,7 +8081,7 @@
       }
     ],
     "shortName": "ISLM",
-    "tvl": 0.152970122769065
+    "tvl": 0.14562613401527658
   },
   "112358": {
     "chain": "METAO",
@@ -8736,7 +8751,7 @@
     ],
     "shortName": "c2flr",
     "slip44": 1,
-    "tvl": 267184712.48332497
+    "tvl": 226589527.42040238
   },
   "1140": {
     "chain": "MATH",
@@ -10060,7 +10075,7 @@
       }
     ],
     "shortName": "fuseZK",
-    "tvl": 987599.7084340393
+    "tvl": 1173610.2666861855
   },
   "12009": {
     "chain": "SATS",
@@ -11083,7 +11098,7 @@
       }
     ],
     "shortName": "fuse",
-    "tvl": 987599.7084340393
+    "tvl": 1173610.2666861855
   },
   "1221": {
     "chain": "ETH",
@@ -11183,7 +11198,7 @@
     ],
     "shortName": "neox-t4",
     "status": "active",
-    "tvl": 3021.6719335711286
+    "tvl": 2964.904976115148
   },
   "1223": {
     "chain": "ETH",
@@ -11342,6 +11357,48 @@
     "status": "active",
     "tvl": 0
   },
+  "122766": {
+    "chain": "ACE",
+    "chainId": 122766,
+    "faucets": [],
+    "infoURL": "https://acechain.io",
+    "isTestnet": true,
+    "name": "ACE Chain Testnet",
+    "nativeCurrency": {
+      "decimals": 9,
+      "name": "ACE",
+      "symbol": "ACE"
+    },
+    "networkId": 122766,
+    "rpc": [
+      {
+        "url": "https://testnet.acechain.io/rpc"
+      }
+    ],
+    "shortName": "acechain-testnet",
+    "tvl": 0
+  },
+  "122776": {
+    "chain": "ACE",
+    "chainId": 122776,
+    "faucets": [],
+    "infoURL": "https://acechain.io",
+    "isTestnet": false,
+    "name": "ACE Chain",
+    "nativeCurrency": {
+      "decimals": 9,
+      "name": "ACE",
+      "symbol": "ACE"
+    },
+    "networkId": 122776,
+    "rpc": [
+      {
+        "url": "https://rpc.acechain.io"
+      }
+    ],
+    "shortName": "acechain",
+    "status": "incubating"
+  },
   "1228": {
     "chain": "ETH",
     "chainId": 1228,
@@ -11493,7 +11550,7 @@
     ],
     "shortName": "UltronTestnet",
     "slip44": 1,
-    "tvl": 49343.26322142605
+    "tvl": 49797.44788204094
   },
   "12301": {
     "chain": "CTC",
@@ -11672,7 +11729,7 @@
       }
     ],
     "shortName": "UtronMainnet",
-    "tvl": 49343.26322142605
+    "tvl": 49797.44788204094
   },
   "12321": {
     "chain": "BLG",
@@ -12352,6 +12409,35 @@
     ],
     "shortName": "shr",
     "slip44": 1
+  },
+  "1234571": {
+    "chain": "PRIMIUM",
+    "chainId": 1234571,
+    "explorers": [
+      {
+        "name": "Primium Explorer",
+        "standard": "EIP3091",
+        "url": "https://explorer-testnet.codexnetwork.org"
+      }
+    ],
+    "faucets": [],
+    "infoURL": "https://staking-testnet.codexnetwork.org/",
+    "isTestnet": true,
+    "name": "Primium Testnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "DEX",
+      "symbol": "DEX"
+    },
+    "networkId": 1234571,
+    "rpc": [
+      {
+        "url": "https://node1-testnet.codexnetwork.org"
+      }
+    ],
+    "shortName": "primium-testnet",
+    "slip44": 1,
+    "tvl": 0
   },
   "1235": {
     "chain": "ITX",
@@ -14164,7 +14250,7 @@
       }
     ],
     "shortName": "unichain",
-    "tvl": 24552596.711287383
+    "tvl": 21759218.374173656
   },
   "1300": {
     "chain": "GLUE",
@@ -14297,7 +14383,7 @@
       }
     ],
     "shortName": "unichain-sep",
-    "tvl": 24552596.711287383
+    "tvl": 21759218.374173656
   },
   "130526": {
     "chain": "RPHX",
@@ -14739,7 +14825,7 @@
       }
     ],
     "shortName": "aurora",
-    "tvl": 5140925.166015268
+    "tvl": 5301176.447320167
   },
   "1313161555": {
     "chain": "NEAR",
@@ -14782,7 +14868,7 @@
     ],
     "shortName": "aurora-testnet",
     "slip44": 1,
-    "tvl": 5140925.166015268
+    "tvl": 5301176.447320167
   },
   "1313161556": {
     "chain": "NEAR",
@@ -15400,6 +15486,11 @@
         "name": "Seiscan",
         "standard": "EIP3091",
         "url": "https://seiscan.io"
+      },
+      {
+        "name": "Codex Scan",
+        "standard": "EIP3091",
+        "url": "https://scan.codex.io/sei"
       }
     ],
     "faucets": [],
@@ -15462,7 +15553,7 @@
     ],
     "shortName": "sei",
     "slip44": 19000118,
-    "tvl": 35371013.47434337
+    "tvl": 23216150.41114441
   },
   "132902": {
     "chain": "formtestnet",
@@ -15692,7 +15783,7 @@
     ],
     "shortName": "beam-testnet",
     "slip44": 1,
-    "tvl": 1374859.8378552613
+    "tvl": 1333757.6525433422
   },
   "1336": {
     "chain": "KII",
@@ -15826,7 +15917,7 @@
       }
     ],
     "shortName": "imx",
-    "tvl": 10880351.565004112
+    "tvl": 10823160.919854444
   },
   "13371337": {
     "chain": "PEP",
@@ -16392,7 +16483,7 @@
     ],
     "shortName": "imx-testnet",
     "slip44": 1,
-    "tvl": 10880351.565004112
+    "tvl": 10823160.919854444
   },
   "135": {
     "chain": "Alyx Chain Testnet",
@@ -16906,10 +16997,6 @@
       },
       {
         "tracking": "limited",
-        "url": "https://rpc.private.mev-x.com/polygon"
-      },
-      {
-        "tracking": "limited",
         "url": "https://matic.rpc.sentio.xyz"
       },
       {
@@ -16961,7 +17048,7 @@
     ],
     "shortName": "pol",
     "slip44": 966,
-    "tvl": 643559194.9116925
+    "tvl": 577082299.437626
   },
   "1370": {
     "chain": "Ramestta",
@@ -17730,7 +17817,7 @@
       }
     ],
     "shortName": "flr",
-    "tvl": 267184712.48332497
+    "tvl": 226589527.42040238
   },
   "140": {
     "chain": "ERA",
@@ -18649,7 +18736,7 @@
       }
     ],
     "shortName": "monad",
-    "tvl": 1522058879.3556137
+    "tvl": 1311767366.9090893
   },
   "14324": {
     "chain": "EVO",
@@ -18901,7 +18988,7 @@
     ],
     "shortName": "xrplevm",
     "slip44": 144,
-    "tvl": 21856.25738736997
+    "tvl": 19223.753096144843
   },
   "1440002": {
     "chain": "XRPLEVM Devnet",
@@ -19370,7 +19457,7 @@
       }
     ],
     "shortName": "sonic",
-    "tvl": 20450398.12204323
+    "tvl": 19940281.329743393
   },
   "14601": {
     "chain": "sonic-testnet",
@@ -19419,7 +19506,7 @@
       }
     ],
     "shortName": "sonic-testnet",
-    "tvl": 20450398.12204323
+    "tvl": 19940281.329743393
   },
   "147": {
     "chain": "Flag",
@@ -20213,7 +20300,7 @@
     "shortName": "rbn",
     "slip44": 824,
     "status": "active",
-    "tvl": 37716.07080618425
+    "tvl": 25895.96511322244
   },
   "15112026": {
     "chain": "BLENO",
@@ -20423,7 +20510,7 @@
       }
     ],
     "shortName": "data",
-    "tvl": 4566920.3744964115
+    "tvl": 3645911.1904360657
   },
   "1515": {
     "chain": "BMC",
@@ -20793,7 +20880,7 @@
     "shortName": "rbn-testnet",
     "slip44": 1,
     "status": "active",
-    "tvl": 37716.07080618425
+    "tvl": 25895.96511322244
   },
   "153043": {
     "chain": "WHEAT",
@@ -23356,7 +23443,7 @@
     ],
     "shortName": "0g",
     "testnet": false,
-    "tvl": 121745.67991680169
+    "tvl": 110235.88530790315
   },
   "1666600000": {
     "chain": "Harmony",
@@ -23778,7 +23865,7 @@
     ],
     "shortName": "tko-mainnet",
     "status": "active",
-    "tvl": 159939.61558264287
+    "tvl": 125724.89245005717
   },
   "167012": {
     "chain": "KASPLEX",
@@ -23849,7 +23936,7 @@
     ],
     "shortName": "tko-hoodi",
     "status": "active",
-    "tvl": 159939.61558264287
+    "tvl": 125724.89245005717
   },
   "16718": {
     "chain": "ambnet",
@@ -23921,7 +24008,7 @@
     ],
     "shortName": "pharos",
     "title": "Pharos Mainnet",
-    "tvl": 161427744.39449945
+    "tvl": 194884931.19892547
   },
   "168": {
     "chain": "AIOZ",
@@ -24316,9 +24403,6 @@
         "url": "https://manta-pacific-gascap.calderachain.xyz/http"
       },
       {
-        "url": "https://www.tencentcloud-rpc.com/v2/manta/manta-rpc"
-      },
-      {
         "url": "https://r1.pacific.manta.systems/http"
       },
       {
@@ -24336,10 +24420,6 @@
         "url": "wss://manta-pacific.drpc.org"
       },
       {
-        "tracking": "none",
-        "url": "https://endpoints.omniatech.io/v1/manta-pacific/mainnet/public"
-      },
-      {
         "tracking": "limited",
         "url": "https://manta-pacific-mainnet.rpc.sentio.xyz"
       },
@@ -24352,7 +24432,7 @@
       }
     ],
     "shortName": "manta",
-    "tvl": 3606058.349756036
+    "tvl": 3305830.352132314
   },
   "16963": {
     "chain": "BOTCY",
@@ -25450,7 +25530,7 @@
       }
     ],
     "shortName": "reya",
-    "tvl": 9857991.701283092
+    "tvl": 10078515.676881677
   },
   "173": {
     "chain": "ENI",
@@ -25498,7 +25578,7 @@
       }
     ],
     "shortName": "eni",
-    "tvl": 1157099.9110449287
+    "tvl": 1157324.494673742
   },
   "1731313": {
     "chain": "ETH",
@@ -25621,7 +25701,7 @@
       }
     ],
     "shortName": "eni-test",
-    "tvl": 1157099.9110449287
+    "tvl": 1157324.494673742
   },
   "1740": {
     "chain": "Metal L2 Testnet",
@@ -27605,7 +27685,7 @@
     "shortName": "soneium",
     "status": "active",
     "title": "Soneium mainnet",
-    "tvl": 10180354.409102894
+    "tvl": 10208002.184062477
   },
   "18686": {
     "chain": "MXC zkEVM",
@@ -28332,7 +28412,7 @@
       }
     ],
     "shortName": "lightlink_phoenix",
-    "tvl": 17834.601871390652
+    "tvl": 16624.525224151294
   },
   "1891": {
     "chain": "Lightlink Pegasus Testnet",
@@ -28518,7 +28598,7 @@
       }
     ],
     "shortName": "sgb",
-    "tvl": 233442.93611428206
+    "tvl": 228477.90664762293
   },
   "190": {
     "chain": "Underchain 1",
@@ -28868,7 +28948,7 @@
       }
     ],
     "shortName": "bitci",
-    "tvl": 759.1108587386477
+    "tvl": 753.0823980593735
   },
   "19077": {
     "chain": "blockx",
@@ -28943,7 +29023,7 @@
     ],
     "shortName": "tbitci",
     "slip44": 1,
-    "tvl": 759.1108587386477
+    "tvl": 753.0823980593735
   },
   "1909": {
     "chain": "MRK",
@@ -29965,7 +30045,7 @@
     ],
     "shortName": "soneium-minato",
     "title": "Soneium Testnet Minato",
-    "tvl": 10180354.409102894
+    "tvl": 10208002.184062477
   },
   "19478": {
     "chain": "Trustivon",
@@ -30113,8 +30193,8 @@
     "name": "STRATO Helium Testnet",
     "nativeCurrency": {
       "decimals": 18,
-      "name": "USDST",
-      "symbol": "USDST"
+      "name": "STRATO",
+      "symbol": "STRATO"
     },
     "networkId": 195049586845898,
     "rpc": [
@@ -30337,7 +30417,7 @@
       }
     ],
     "shortName": "tokb",
-    "tvl": 229786828.58693627
+    "tvl": 469479963.3485205
   },
   "19527": {
     "chain": "Magnet",
@@ -30608,7 +30688,7 @@
     ],
     "shortName": "okb",
     "status": "active",
-    "tvl": 229786828.58693627
+    "tvl": 469479963.3485205
   },
   "19600": {
     "chain": "LBRY",
@@ -31495,6 +31575,44 @@
     ],
     "shortName": "lydia"
   },
+  "19890": {
+    "chain": "BAV",
+    "chainId": 19890,
+    "chainSlug": "bav",
+    "explorers": [
+      {
+        "icon": "bav",
+        "name": "BAV Scan",
+        "standard": "EIP3091",
+        "url": "https://bav-scan.infobabe09.workers.dev"
+      }
+    ],
+    "faucets": [
+      "https://bav-scan.infobabe09.workers.dev"
+    ],
+    "features": [
+      {
+        "name": "EIP155"
+      }
+    ],
+    "icon": "bav",
+    "infoURL": "https://bav-scan.infobabe09.workers.dev",
+    "isTestnet": true,
+    "name": "BAV Testnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "BABE",
+      "symbol": "BABE"
+    },
+    "networkId": 19890,
+    "rpc": [
+      {
+        "url": "https://bav-scan.infobabe09.workers.dev/rpc"
+      }
+    ],
+    "shortName": "bav-testnet",
+    "tvl": 0
+  },
   "198989": {
     "chain": "LYDIA-TESTNET",
     "chainId": 198989,
@@ -31563,7 +31681,7 @@
       }
     ],
     "shortName": "BTT",
-    "tvl": 142648.94586396028
+    "tvl": 131897.72922261554
   },
   "1990": {
     "chain": "QIEV3",
@@ -31603,7 +31721,7 @@
       }
     ],
     "shortName": "QIEV3",
-    "tvl": 77332.43504435089
+    "tvl": 59427.093562358335
   },
   "19901": {
     "chain": "MON",
@@ -31986,7 +32104,7 @@
       }
     ],
     "shortName": "xp-test",
-    "tvl": 4422011.465187512
+    "tvl": 3852873.802474391
   },
   "1999": {
     "chain": "TSTOC",
@@ -32208,7 +32326,7 @@
       }
     ],
     "shortName": "esc",
-    "tvl": 202264.78675455874
+    "tvl": 177291.43412082357
   },
   "200": {
     "chain": "AOX",
@@ -32921,7 +33039,7 @@
     ],
     "shortName": "btrt",
     "slip44": 1,
-    "tvl": 562714.0888967706
+    "tvl": 552240.2067128007
   },
   "2009": {
     "chain": "CloudWalk Mainnet",
@@ -33004,7 +33122,60 @@
     ],
     "shortName": "btr",
     "slip44": 1,
-    "tvl": 562714.0888967706
+    "tvl": 552240.2067128007
+  },
+  "200934": {
+    "chain": "MMIX",
+    "chainId": 200934,
+    "faucets": [],
+    "infoURL": "https://mmix.io/",
+    "isTestnet": true,
+    "name": "MMIX Devnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "MMIX Coin",
+      "symbol": "MMIX"
+    },
+    "networkId": 200934,
+    "rpc": [],
+    "shortName": "mmix-devnet",
+    "status": "incubating",
+    "tvl": 0
+  },
+  "200955": {
+    "chain": "MMIX",
+    "chainId": 200955,
+    "faucets": [],
+    "infoURL": "https://mmix.io/",
+    "isTestnet": true,
+    "name": "MMIX Testnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "MMIX Coin",
+      "symbol": "MMIX"
+    },
+    "networkId": 200955,
+    "rpc": [],
+    "shortName": "mmix-testnet",
+    "status": "incubating",
+    "tvl": 0
+  },
+  "200989": {
+    "chain": "MMIX",
+    "chainId": 200989,
+    "faucets": [],
+    "infoURL": "https://mmix.io/",
+    "isTestnet": false,
+    "name": "MMIX Mainnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "MMIX Coin",
+      "symbol": "MMIX"
+    },
+    "networkId": 200989,
+    "rpc": [],
+    "shortName": "mmix",
+    "status": "incubating"
   },
   "201": {
     "chain": "MOAC",
@@ -33698,7 +33869,7 @@
       }
     ],
     "shortName": "ronin",
-    "tvl": 7881971.857638548
+    "tvl": 7390954.071984644
   },
   "20201022": {
     "chain": "PEGO",
@@ -34680,7 +34851,7 @@
       }
     ],
     "shortName": "xp",
-    "tvl": 4422011.465187512
+    "tvl": 3852873.802474391
   },
   "20250407": {
     "chain": "PlatON",
@@ -35243,6 +35414,30 @@
       }
     ],
     "shortName": "cook"
+  },
+  "20261118": {
+    "chain": "ICT",
+    "chainId": 20261118,
+    "faucets": [
+      "https://faucet.incentium.org"
+    ],
+    "infoURL": "https://incentium.org",
+    "isTestnet": true,
+    "name": "Incentium Testnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "Incentium",
+      "symbol": "ICT"
+    },
+    "networkId": 20261118,
+    "rpc": [
+      {
+        "url": "https://evm-testnet.incentium.org"
+      }
+    ],
+    "shortName": "ict-testnet",
+    "status": "active",
+    "tvl": 0
   },
   "202624": {
     "chain": "ETH",
@@ -35861,7 +36056,7 @@
     ],
     "shortName": "obnb",
     "slip44": 714,
-    "tvl": 928381.1964054292
+    "tvl": 880208.388299777
   },
   "2040": {
     "chain": "VANAR",
@@ -36366,7 +36561,7 @@
       }
     ],
     "shortName": "vc-testnet",
-    "tvl": 5857.592162243579
+    "tvl": 4945.404449194628
   },
   "2061": {
     "chain": "ZIG",
@@ -36515,7 +36710,7 @@
       }
     ],
     "shortName": "vc",
-    "tvl": 5857.592162243579
+    "tvl": 4945.404449194628
   },
   "2070": {
     "chain": "NTX",
@@ -37014,7 +37209,7 @@
       }
     ],
     "shortName": "fluent-testnet",
-    "tvl": 14208763.140439117
+    "tvl": 12604282.683785267
   },
   "21": {
     "chain": "ETH",
@@ -37048,7 +37243,7 @@
       }
     ],
     "shortName": "esct",
-    "tvl": 202264.78675455874
+    "tvl": 177291.43412082357
   },
   "210": {
     "chain": "BTN",
@@ -38084,7 +38279,7 @@
       }
     ],
     "shortName": "ggchain",
-    "tvl": 1223.2155582332161
+    "tvl": 1222.897085880953
   },
   "2122": {
     "chain": "METAD",
@@ -38308,35 +38503,6 @@
       }
     ],
     "shortName": "autheo-testnet",
-    "tvl": 0
-  },
-  "2129": {
-    "chain": "Memento",
-    "chainId": 2129,
-    "explorers": [],
-    "faucets": [
-      "https://faucet.memento.zeeve.online"
-    ],
-    "features": [
-      {
-        "name": "EIP155"
-      }
-    ],
-    "infoURL": "https://mementoblockchain.com/zk-chain",
-    "isTestnet": true,
-    "name": "Memento Testnet",
-    "nativeCurrency": {
-      "decimals": 18,
-      "name": "Ether",
-      "symbol": "ETH"
-    },
-    "networkId": 2129,
-    "rpc": [
-      {
-        "url": "https://rpc.memento.zeeve.online"
-      }
-    ],
-    "shortName": "memento-testnet",
     "tvl": 0
   },
   "213": {
@@ -39350,7 +39516,7 @@
       }
     ],
     "shortName": "stable-testnet",
-    "tvl": 185263592.65403256
+    "tvl": 329924627.66733974
   },
   "2202": {
     "chain": "ABN",
@@ -40031,7 +40197,7 @@
       }
     ],
     "shortName": "tkava",
-    "tvl": 13899351.966881232
+    "tvl": 12264523.676735027
   },
   "2222": {
     "chain": "KAVA",
@@ -40123,7 +40289,7 @@
       }
     ],
     "shortName": "kava",
-    "tvl": 13899351.966881232
+    "tvl": 12264523.676735027
   },
   "22222": {
     "chain": "ETH",
@@ -40251,7 +40417,7 @@
       }
     ],
     "shortName": "hdx",
-    "tvl": 36563120.54097401
+    "tvl": 20834932.798908234
   },
   "2222222": {
     "chain": "CWEB BNB",
@@ -41768,6 +41934,41 @@
     ],
     "shortName": "ares"
   },
+  "2325": {
+    "chain": "MCN",
+    "chainId": 2325,
+    "explorers": [
+      {
+        "name": "MCNScan",
+        "standard": "EIP3091",
+        "url": "https://mcnscan.org"
+      }
+    ],
+    "faucets": [],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "infoURL": "https://mcnblockchain.com",
+    "isTestnet": false,
+    "name": "MCN Blockchain",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "MCN",
+      "symbol": "MCN"
+    },
+    "networkId": 2325,
+    "rpc": [
+      {
+        "url": "https://rpc.mcnblockchain.com"
+      }
+    ],
+    "shortName": "mcn"
+  },
   "23294": {
     "chain": "Sapphire",
     "chainId": 23294,
@@ -41811,7 +42012,7 @@
       }
     ],
     "shortName": "sapphire",
-    "tvl": 457070.42533313687
+    "tvl": 388673.008621088
   },
   "23295": {
     "chain": "Sapphire",
@@ -41848,7 +42049,7 @@
     ],
     "shortName": "sapphire-testnet",
     "slip44": 1,
-    "tvl": 457070.42533313687
+    "tvl": 388673.008621088
   },
   "233": {
     "chain": "Ethernity",
@@ -42199,7 +42400,7 @@
     ],
     "shortName": "goat",
     "title": "GOAT Network",
-    "tvl": 59268.9355807962
+    "tvl": 52069.91934941515
   },
   "23451": {
     "chain": "DreyerX",
@@ -42668,7 +42869,7 @@
       }
     ],
     "shortName": "besc",
-    "tvl": 38409.64583394843
+    "tvl": 33203.33615781257
   },
   "238": {
     "chain": "ETH",
@@ -42842,7 +43043,7 @@
     "shortName": "tacchain",
     "slip44": 60,
     "title": "TAC Mainnet",
-    "tvl": 355919.5966410616
+    "tvl": 180799.57523719245
   },
   "2390": {
     "chain": "TAC",
@@ -43032,7 +43233,7 @@
     ],
     "shortName": "zkTCRO",
     "slip44": 1,
-    "tvl": 475281.5584349524
+    "tvl": 381060.8893000501
   },
   "2400": {
     "chain": "TCG Verse",
@@ -43293,7 +43494,7 @@
       }
     ],
     "shortName": "K2-mainnet",
-    "tvl": 113.50170106992876
+    "tvl": 0
   },
   "24101": {
     "chain": "Incentiv",
@@ -43973,7 +44174,7 @@
     ],
     "shortName": "ewt",
     "slip44": 246,
-    "tvl": 49843.12389378744
+    "tvl": 38402.471626302264
   },
   "246529": {
     "chain": "ARTIS",
@@ -44153,14 +44354,6 @@
         "url": "https://node.1000x.ch"
       },
       {
-        "tracking": "none",
-        "url": "https://0xrpc.io/mint"
-      },
-      {
-        "tracking": "none",
-        "url": "wss://0xrpc.io/mint"
-      },
-      {
         "tracking": "yes",
         "url": "https://24734.rpc.thirdweb.com"
       }
@@ -44321,7 +44514,7 @@
       }
     ],
     "shortName": "OAS",
-    "tvl": 188963.52194300393
+    "tvl": 168525.00709687095
   },
   "24816": {
     "chain": "Recall",
@@ -44560,7 +44753,7 @@
       }
     ],
     "shortName": "cro",
-    "tvl": 107733426.73992224
+    "tvl": 95955949.56629509
   },
   "250": {
     "chain": "FTM",
@@ -44664,7 +44857,7 @@
       }
     ],
     "shortName": "ftm",
-    "tvl": 4667501.11744283
+    "tvl": 2571552.6788729057
   },
   "2500": {
     "chain": "CChain",
@@ -44843,7 +45036,7 @@
     "rpc": [],
     "shortName": "K2-testnet",
     "status": "incubating",
-    "tvl": 113.50170106992876
+    "tvl": 0
   },
   "2517": {
     "chain": "SVPTEST",
@@ -45039,7 +45232,7 @@
     ],
     "shortName": "frax",
     "status": "active",
-    "tvl": 26303758.351109717
+    "tvl": 24021834.178728215
   },
   "2523": {
     "chain": "FRAX",
@@ -45074,7 +45267,7 @@
     "shortName": "fraxtal-hoodi-testnet",
     "slip44": 1,
     "status": "active",
-    "tvl": 26303758.351109717
+    "tvl": 24021834.178728215
   },
   "2525": {
     "chain": "inEVM",
@@ -45178,7 +45371,7 @@
       }
     ],
     "shortName": "anubi",
-    "tvl": 0
+    "tvl": 417883732.01317966
   },
   "253": {
     "chain": "GLXP",
@@ -45341,7 +45534,7 @@
       }
     ],
     "shortName": "fluent",
-    "tvl": 14208763.140439117
+    "tvl": 12604282.683785267
   },
   "254": {
     "chain": "SWAN",
@@ -45387,7 +45580,7 @@
       }
     ],
     "shortName": "Swan",
-    "tvl": 946.605430933688
+    "tvl": 1154.1635126131234
   },
   "255": {
     "chain": "ETH",
@@ -45881,7 +46074,7 @@
     ],
     "shortName": "kubt",
     "slip44": 1,
-    "tvl": 3924733.513590162
+    "tvl": 4206295.93202063
   },
   "259251": {
     "chain": "KUB",
@@ -47129,6 +47322,43 @@
     "title": "Neura Devnet",
     "tvl": 0
   },
+  "26800": {
+    "chain": "ANT",
+    "chainId": 26800,
+    "explorers": [
+      {
+        "name": "ANT CHAIN Explorer",
+        "standard": "EIP3091",
+        "url": "https://antchain.tech/explorer"
+      }
+    ],
+    "faucets": [],
+    "infoURL": "https://antchain.tech",
+    "isTestnet": false,
+    "name": "ANT CHAIN",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "ANT",
+      "symbol": "ANT"
+    },
+    "networkId": 26800,
+    "parent": {
+      "bridges": [
+        {
+          "url": "https://antchain.tech/bridge/"
+        }
+      ],
+      "chain": "eip155-4663",
+      "type": "L2"
+    },
+    "rpc": [
+      {
+        "url": "https://rpc.antchain.tech"
+      }
+    ],
+    "shortName": "antchain",
+    "status": "active"
+  },
   "26863": {
     "chain": "OasisChain",
     "chainId": 26863,
@@ -47609,7 +47839,7 @@
     ],
     "shortName": "tmorph",
     "slip44": 1,
-    "tvl": 86620049.4060381
+    "tvl": 77438350.3361724
   },
   "27125": {
     "chain": "XferChain Testnet",
@@ -48368,7 +48598,7 @@
       }
     ],
     "shortName": "lachain",
-    "tvl": 44443.019989320645
+    "tvl": 44150.347476582996
   },
   "2741": {
     "chain": "Abstract",
@@ -48384,6 +48614,11 @@
         "name": "Abstract Explorer",
         "standard": "EIP3091",
         "url": "https://explorer.mainnet.abs.xyz"
+      },
+      {
+        "name": "Codex Scan",
+        "standard": "EIP3091",
+        "url": "https://scan.codex.io/abs"
       }
     ],
     "faucets": [],
@@ -48436,7 +48671,7 @@
       }
     ],
     "shortName": "abstract",
-    "tvl": 2181218.1062523522
+    "tvl": 1930380.2321873326
   },
   "274630": {
     "chain": "ETH",
@@ -48617,6 +48852,58 @@
       }
     ],
     "shortName": "drby"
+  },
+  "27600": {
+    "chain": "ARM",
+    "chainId": 27600,
+    "faucets": [],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "infoURL": "https://armchain.org",
+    "isTestnet": false,
+    "name": "ArmChain Mainnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "ARM",
+      "symbol": "ARM"
+    },
+    "networkId": 27600,
+    "rpc": [],
+    "shortName": "arm",
+    "status": "incubating"
+  },
+  "27601": {
+    "chain": "ARM",
+    "chainId": 27601,
+    "faucets": [],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "infoURL": "https://armchain.org",
+    "isTestnet": true,
+    "name": "ArmChain Testnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "Testnet ARM",
+      "symbol": "ARM"
+    },
+    "networkId": 27601,
+    "rpc": [],
+    "shortName": "tarm",
+    "slip44": 1,
+    "status": "incubating",
+    "tvl": 0
   },
   "2777": {
     "chain": "GM Network Mainnet",
@@ -49214,7 +49501,7 @@
     "shortName": "morph",
     "slip44": 1,
     "title": "Morph Mainnet",
-    "tvl": 86620049.4060381
+    "tvl": 77438350.3361724
   },
   "2828": {
     "chain": "CANDY",
@@ -49304,6 +49591,41 @@
     ],
     "shortName": "zillsep",
     "slip44": 1,
+    "status": "active",
+    "tvl": 0
+  },
+  "28482": {
+    "chain": "Gensyn",
+    "chainId": 28482,
+    "explorers": [
+      {
+        "name": "Gensyn Testnet Explorer",
+        "standard": "EIP3091",
+        "url": "https://explorer.testnet.gensyn.ai"
+      }
+    ],
+    "faucets": [],
+    "icon": "gensyn-testnet",
+    "infoURL": "https://gensyn.network/",
+    "isTestnet": true,
+    "name": "Gensyn Testnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "Ether",
+      "symbol": "ETH"
+    },
+    "networkId": 28482,
+    "parent": {
+      "bridges": [],
+      "chain": "eip155-11155111",
+      "type": "L2"
+    },
+    "rpc": [
+      {
+        "url": "https://rpc.testnet.gensyn.ai"
+      }
+    ],
+    "shortName": "gensyn-testnet",
     "status": "active",
     "tvl": 0
   },
@@ -49732,7 +50054,7 @@
       }
     ],
     "shortName": "Boba",
-    "tvl": 1983887.8824473927
+    "tvl": 1511687.0530486242
   },
   "28802": {
     "chain": "TCENT",
@@ -50288,7 +50610,7 @@
       }
     ],
     "shortName": "morph",
-    "tvl": 86620049.4060381
+    "tvl": 77438350.3361724
   },
   "2911": {
     "chain": "ETH",
@@ -50633,7 +50955,7 @@
     ],
     "shortName": "hedera-mainnet",
     "slip44": 3030,
-    "tvl": 43009508.162044145
+    "tvl": 38645078.90821784
   },
   "29536": {
     "chain": "KaiChain",
@@ -50771,7 +51093,7 @@
     ],
     "shortName": "hedera-testnet",
     "slip44": 1,
-    "tvl": 43009508.162044145
+    "tvl": 38645078.90821784
   },
   "2966": {
     "chain": "AXON",
@@ -50901,6 +51223,58 @@
     ],
     "shortName": "hedera-localnet",
     "slip44": 3030
+  },
+  "299": {
+    "chain": "YOA",
+    "chainId": 299,
+    "faucets": [],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "infoURL": "https://yoa.network",
+    "isTestnet": false,
+    "name": "Yoa Mainnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "Yoa",
+      "symbol": "YOA"
+    },
+    "networkId": 299,
+    "rpc": [],
+    "shortName": "yoa",
+    "status": "incubating"
+  },
+  "2990": {
+    "chain": "YOA",
+    "chainId": 2990,
+    "faucets": [],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "infoURL": "https://yoa.network",
+    "isTestnet": true,
+    "name": "Yoa Testnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "Yoa Testnet Yoa",
+      "symbol": "tYOA"
+    },
+    "networkId": 2990,
+    "rpc": [],
+    "shortName": "yoa-testnet",
+    "slip44": 1,
+    "status": "incubating",
+    "tvl": 0
   },
   "299792": {
     "chain": "t1",
@@ -51113,7 +51487,7 @@
     ],
     "shortName": "rsk",
     "slip44": 137,
-    "tvl": 53988187.7125478
+    "tvl": 43188199.394952014
   },
   "300": {
     "chain": "ETH",
@@ -51178,7 +51552,7 @@
     ],
     "shortName": "zksync-sepolia",
     "slip44": 1,
-    "tvl": 10510594.879743172
+    "tvl": 9357128.194919135
   },
   "3000": {
     "chain": "CENNZnet",
@@ -52516,7 +52890,7 @@
     ],
     "shortName": "trsk",
     "slip44": 1,
-    "tvl": 53988187.7125478
+    "tvl": 43188199.394952014
   },
   "3100": {
     "chain": "EVMCC",
@@ -53056,7 +53430,7 @@
     ],
     "shortName": "got",
     "slip44": 1,
-    "tvl": 6419.910611255624
+    "tvl": 6418.682152248848
   },
   "31338": {
     "chain": "BVM20",
@@ -53187,7 +53561,7 @@
     ],
     "shortName": "filecoin",
     "slip44": 461,
-    "tvl": 20898143.458193112
+    "tvl": 16038530.687497953
   },
   "31414": {
     "chain": "Evoke",
@@ -53497,7 +53871,7 @@
       }
     ],
     "shortName": "mezo-testnet",
-    "tvl": 50747449.812672764
+    "tvl": 42238315.25268067
   },
   "31612": {
     "chain": "Mezo",
@@ -53569,7 +53943,7 @@
       }
     ],
     "shortName": "mezo",
-    "tvl": 50747449.812672764
+    "tvl": 42238315.25268067
   },
   "3188": {
     "chain": "BKC",
@@ -53838,7 +54212,7 @@
     ],
     "shortName": "kcs",
     "slip44": 641,
-    "tvl": 704428.4989624005
+    "tvl": 640732.4546671659
   },
   "3210": {
     "chain": "AVI",
@@ -53904,7 +54278,7 @@
     ],
     "shortName": "kcst",
     "slip44": 1,
-    "tvl": 704428.4989624005
+    "tvl": 640732.4546671659
   },
   "322202": {
     "chain": "Parex",
@@ -54276,20 +54650,12 @@
         "url": "https://li-fi-redirect.intustechno.workers.dev/rpc"
       },
       {
-        "tracking": "limited",
-        "url": "https://go.getblock.io/f76c09905def4618a34946bf71851542"
-      },
-      {
         "tracking": "none",
         "url": "https://zksync.drpc.org"
       },
       {
         "tracking": "none",
         "url": "https://public.1rpc.io/zksync2-era"
-      },
-      {
-        "tracking": "none",
-        "url": "https://endpoints.omniatech.io/v1/zksync-era/mainnet/public"
       },
       {
         "tracking": "limited",
@@ -54339,7 +54705,7 @@
       }
     ],
     "shortName": "zksync",
-    "tvl": 10510594.879743172
+    "tvl": 9357128.194919135
   },
   "32427": {
     "chain": "DGCR",
@@ -54475,7 +54841,7 @@
     ],
     "shortName": "CampV2",
     "slip44": 1,
-    "tvl": 73.35703500556032
+    "tvl": 71.60084120320876
   },
   "32520": {
     "chain": "Brise",
@@ -54519,7 +54885,7 @@
       }
     ],
     "shortName": "Brise",
-    "tvl": 1166.554488185244
+    "tvl": 1166.2826056097865
   },
   "326": {
     "chain": "ETH",
@@ -54779,7 +55145,7 @@
       }
     ],
     "shortName": "zil",
-    "tvl": 58569.37575376562
+    "tvl": 60761.10840074361
   },
   "32770": {
     "chain": "ZIL",
@@ -54926,12 +55292,12 @@
         "icon": "vbc",
         "name": "VirBiCoin Explorer",
         "standard": "EIP3091",
-        "url": "https://explorer.digitalregion.jp"
+        "url": "https://explorer.virbicoin.com"
       }
     ],
     "faucets": [],
     "icon": "vbc",
-    "infoURL": "https://vbc.digitalregion.jp",
+    "infoURL": "https://www.virbicoin.com",
     "isTestnet": false,
     "name": "VirBiCoin",
     "nativeCurrency": {
@@ -54942,11 +55308,11 @@
     "networkId": 329,
     "rpc": [
       {
-        "url": "https://rpc.digitalregion.jp"
+        "url": "https://rpc.virbicoin.com"
       }
     ],
     "shortName": "virbicoin",
-    "tvl": 16340.175172216985
+    "tvl": 16335.10264389355
   },
   "32904": {
     "chain": "ECX",
@@ -55090,7 +55456,7 @@
     "faucets": [],
     "infoURL": "https://layerzero.network",
     "isTestnet": false,
-    "name": "Zero Beacon",
+    "name": "Zero [Beacon Chain]",
     "nativeCurrency": {
       "decimals": 18,
       "name": "ZRO",
@@ -55107,7 +55473,7 @@
     "faucets": [],
     "infoURL": "https://layerzero.network",
     "isTestnet": false,
-    "name": "Zero System Zone",
+    "name": "Zero [System Zone]",
     "nativeCurrency": {
       "decimals": 18,
       "name": "ZRO",
@@ -55120,35 +55486,55 @@
   "33002": {
     "chain": "ZERO",
     "chainId": 33002,
-    "explorers": [],
+    "explorers": [
+      {
+        "name": "Zero EVM Zone Explorer",
+        "standard": "EIP3091",
+        "url": "https://explorer.evm.zero.layerzero.network"
+      }
+    ],
     "faucets": [],
     "infoURL": "https://layerzero.network",
     "isTestnet": false,
-    "name": "Zero Interop Zone",
+    "name": "Zero [EVM Zone]",
     "nativeCurrency": {
       "decimals": 18,
       "name": "ZRO",
       "symbol": "ZRO"
     },
     "networkId": 33002,
-    "rpc": [],
-    "shortName": "zero-interop"
+    "rpc": [
+      {
+        "url": "https://public.evm.zero.layerzero.network"
+      }
+    ],
+    "shortName": "zero-evm"
   },
   "33003": {
     "chain": "ZERO",
     "chainId": 33003,
-    "explorers": [],
+    "explorers": [
+      {
+        "name": "Zero ATLAS Explorer",
+        "standard": "EIP3091",
+        "url": "https://explorer.atlas.layerzero.network"
+      }
+    ],
     "faucets": [],
     "infoURL": "https://layerzero.network",
     "isTestnet": false,
-    "name": "LayerZero ATLAS",
+    "name": "Zero [ATLAS]",
     "nativeCurrency": {
       "decimals": 18,
       "name": "ZRO",
       "symbol": "ZRO"
     },
     "networkId": 33003,
-    "rpc": [],
+    "rpc": [
+      {
+        "url": "https://api.atlas.layerzero.network/zone-rpc"
+      }
+    ],
     "shortName": "zero-atlas"
   },
   "33004": {
@@ -55158,7 +55544,7 @@
     "faucets": [],
     "infoURL": "https://layerzero.network",
     "isTestnet": false,
-    "name": "Zero Private Zone",
+    "name": "Zero [Payments Zone]",
     "nativeCurrency": {
       "decimals": 18,
       "name": "ZRO",
@@ -55166,7 +55552,7 @@
     },
     "networkId": 33004,
     "rpc": [],
-    "shortName": "zero-private"
+    "shortName": "zero-payments"
   },
   "3301": {
     "chain": "Realio",
@@ -55420,7 +55806,7 @@
     ],
     "shortName": "zil-testnet",
     "slip44": 1,
-    "tvl": 58569.37575376562
+    "tvl": 60761.10840074361
   },
   "33103": {
     "chain": "ZIL",
@@ -55574,7 +55960,7 @@
       }
     ],
     "shortName": "apechain",
-    "tvl": 2086164.830312264
+    "tvl": 1636553.2307070566
   },
   "33160": {
     "chain": "ECX",
@@ -56359,7 +56745,7 @@
       }
     ],
     "shortName": "PEAQ",
-    "tvl": 497663.239836361
+    "tvl": 490483.08184211334
   },
   "33385": {
     "chain": "ZIL",
@@ -56813,7 +57199,7 @@
       }
     ],
     "shortName": "sdn",
-    "tvl": 0.020138989444695676
+    "tvl": 0.017511709071711838
   },
   "33626250": {
     "chain": "ETH",
@@ -56877,12 +57263,6 @@
     "rpc": [
       {
         "url": "https://mainnet-node1.meronscan.ai"
-      },
-      {
-        "url": "https://mainnet-node2.meronscan.ai"
-      },
-      {
-        "url": "https://mainnet-node3.meronscan.ai"
       }
     ],
     "shortName": "meron-testnet"
@@ -57202,7 +57582,7 @@
     ],
     "shortName": "tcro",
     "slip44": 1,
-    "tvl": 107733426.73992224
+    "tvl": 95955949.56629509
   },
   "339": {
     "chain": "ETH",
@@ -57613,7 +57993,7 @@
     ],
     "shortName": "mantaTestnet",
     "slip44": 1,
-    "tvl": 3606058.349756036
+    "tvl": 3305830.352132314
   },
   "3441006": {
     "chain": "Manta Pacific",
@@ -57673,7 +58053,7 @@
     ],
     "shortName": "mantaSepoliaTestnet",
     "slip44": 1,
-    "tvl": 3606058.349756036
+    "tvl": 3305830.352132314
   },
   "34443": {
     "chain": "ETH",
@@ -57738,7 +58118,7 @@
       }
     ],
     "shortName": "mode",
-    "tvl": 1498944.6209019674
+    "tvl": 1326686.3205099457
   },
   "3448148188": {
     "chain": "TRON",
@@ -57854,9 +58234,7 @@
         "url": "https://testnet-explorer.layeredge.io"
       }
     ],
-    "faucets": [
-      "https://testnet-faucet.layeredge.io"
-    ],
+    "faucets": [],
     "icon": "layerEdge",
     "infoURL": "https://www.layeredge.io",
     "isTestnet": true,
@@ -58297,7 +58675,7 @@
       }
     ],
     "shortName": "q",
-    "tvl": 8596.186222112501
+    "tvl": 7302.259340464843
   },
   "35443": {
     "chain": "Q",
@@ -58332,7 +58710,7 @@
     ],
     "shortName": "q-testnet",
     "slip44": 1,
-    "tvl": 8596.186222112501
+    "tvl": 7302.259340464843
   },
   "355": {
     "chain": "AST",
@@ -58680,7 +59058,7 @@
     ],
     "shortName": "shape",
     "status": "active",
-    "tvl": 174494.32229181594
+    "tvl": 157108.301195611
   },
   "3600": {
     "chain": "AiFi",
@@ -58887,7 +59265,7 @@
       }
     ],
     "shortName": "theta-mainnet",
-    "tvl": 234299.21744967197
+    "tvl": 221137.27367053268
   },
   "362": {
     "chain": "DNC",
@@ -59209,7 +59587,7 @@
     ],
     "shortName": "theta-testnet",
     "slip44": 1,
-    "tvl": 234299.21744967197
+    "tvl": 221137.27367053268
   },
   "3659": {
     "chain": "ZETAPHY",
@@ -59337,6 +59715,11 @@
         "name": "otterscan",
         "standard": "EIP3091",
         "url": "https://otter.pulsechain.com"
+      },
+      {
+        "name": "369scanner",
+        "standard": "EIP3091",
+        "url": "https://369scanner.com"
       }
     ],
     "faucets": [],
@@ -59448,6 +59831,10 @@
         "url": "https://builder.pulsonic.cloud/rpc"
       },
       {
+        "tracking": "limited",
+        "url": "https://rpc.yeponpulse.com"
+      },
+      {
         "url": "https://rpc.swiftnodes.io/rpc/pulsechain?key=${SWIFTNODES_API_KEY}"
       },
       {
@@ -59458,7 +59845,7 @@
     "shortName": "pls",
     "slip44": 60,
     "status": "active",
-    "tvl": 44216650.98193521
+    "tvl": 39241943.5777224
   },
   "3690": {
     "chain": "BTX",
@@ -59526,7 +59913,42 @@
       }
     ],
     "shortName": "adi",
-    "tvl": 1775852.3968096508
+    "tvl": 844501.4563039168
+  },
+  "3690369": {
+    "chain": "Pagachain",
+    "chainId": 3690369,
+    "explorers": [
+      {
+        "name": "Pagachain Explorer",
+        "standard": "EIP3091",
+        "url": "https://explorer.pagachain.com"
+      }
+    ],
+    "faucets": [],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "infoURL": "https://explorer.pagachain.com",
+    "isTestnet": false,
+    "name": "Pagachain",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "Cent",
+      "symbol": "CENT"
+    },
+    "networkId": 3690369,
+    "rpc": [
+      {
+        "url": "https://pagachain.com"
+      }
+    ],
+    "shortName": "pagachain"
   },
   "3693": {
     "chain": "EMPIRE",
@@ -59975,7 +60397,7 @@
       }
     ],
     "shortName": "edent",
-    "tvl": 3454.176295879669
+    "tvl": 3024.991400487065
   },
   "3737": {
     "chain": "Crossbell",
@@ -60644,7 +61066,7 @@
       }
     ],
     "shortName": "zeniq",
-    "tvl": 11749.00393541057
+    "tvl": 8210.705222878494
   },
   "3838": {
     "chain": "FAVO",
@@ -60911,7 +61333,7 @@
       }
     ],
     "shortName": "zkCRO",
-    "tvl": 475281.5584349524
+    "tvl": 381060.8893000501
   },
   "38833": {
     "chain": "Igra",
@@ -60949,7 +61371,7 @@
       }
     ],
     "shortName": "igra",
-    "tvl": 408796.20218095614
+    "tvl": 368797.39482360537
   },
   "38836": {
     "chain": "Igra",
@@ -60987,7 +61409,7 @@
     ],
     "shortName": "igra-testnet",
     "testnet": true,
-    "tvl": 408796.20218095614
+    "tvl": 368797.39482360537
   },
   "3885": {
     "chain": "Firechain",
@@ -61617,7 +62039,7 @@
     ],
     "shortName": "nrg",
     "slip44": 39797,
-    "tvl": 29951.310177916526
+    "tvl": 29366.28242708796
   },
   "398": {
     "chain": "NEAR",
@@ -61956,7 +62378,7 @@
       }
     ],
     "shortName": "TelosEVM",
-    "tvl": 2097568.8349659783
+    "tvl": 2174273.60982485
   },
   "400": {
     "chain": "HPN",
@@ -62895,7 +63317,7 @@
     ],
     "shortName": "TelosEVMTestnet",
     "slip44": 1,
-    "tvl": 2097568.8349659783
+    "tvl": 2174273.60982485
   },
   "410": {
     "chain": "MAROO",
@@ -63106,7 +63528,7 @@
       }
     ],
     "shortName": "citrea",
-    "tvl": 13175403.541128581
+    "tvl": 11969933.764470465
   },
   "411994": {
     "chain": "PLN",
@@ -63137,6 +63559,43 @@
       }
     ],
     "shortName": "pln"
+  },
+  "41234": {
+    "chain": "BWSC",
+    "chainId": 41234,
+    "explorers": [
+      {
+        "icon": "bluewolfchain",
+        "name": "Bluewolfchain Explorer",
+        "standard": "EIP3091",
+        "url": "https://syncblock.network/evm/explorer"
+      }
+    ],
+    "faucets": [],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "icon": "bluewolfchain",
+    "infoURL": "https://www.bluewolfchain.com",
+    "isTestnet": false,
+    "name": "Bluewolfchain Mainnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "Bluewolfchain",
+      "symbol": "BWSC"
+    },
+    "networkId": 41234,
+    "rpc": [
+      {
+        "url": "https://syncblock.network/evm"
+      }
+    ],
+    "shortName": "bwsc"
   },
   "41295": {
     "chain": "rootVX",
@@ -63721,7 +64180,7 @@
       }
     ],
     "shortName": "edu-chain",
-    "tvl": 702.9396640605153
+    "tvl": 739.1936805297325
   },
   "42": {
     "chain": "LUKSO",
@@ -63781,7 +64240,7 @@
       }
     ],
     "shortName": "lukso",
-    "tvl": 946832.0307522665
+    "tvl": 742541.5965927417
   },
   "420": {
     "chain": "ETH",
@@ -64119,7 +64578,7 @@
     ],
     "shortName": "lukso-testnet",
     "slip44": 1,
-    "tvl": 946832.0307522665
+    "tvl": 742541.5965927417
   },
   "4202": {
     "chain": "ETH",
@@ -65011,6 +65470,10 @@
         "url": "https://rpc.driftguard.live/arb"
       },
       {
+        "tracking": "limited",
+        "url": "https://arbitrum.daybreak-rpc.network"
+      },
+      {
         "url": "https://arb-mainnet.g.alchemy.com/v2/${ALCHEMY_API_KEY}"
       },
       {
@@ -65031,7 +65494,7 @@
       }
     ],
     "shortName": "arb1",
-    "tvl": 1914347858.2393944
+    "tvl": 1747500623.638995
   },
   "421611": {
     "chain": "ETH",
@@ -65129,7 +65592,7 @@
     "shortName": "arb-goerli",
     "slip44": 1,
     "title": "Arbitrum Goerli Rollup Testnet",
-    "tvl": 1914347858.2393944
+    "tvl": 1747500623.638995
   },
   "4216137055": {
     "chain": "OLT",
@@ -65246,7 +65709,7 @@
     "shortName": "arb-sep",
     "slip44": 1,
     "title": "Arbitrum Sepolia Rollup Testnet",
-    "tvl": 1914347858.2393944
+    "tvl": 1747500623.638995
   },
   "4217": {
     "chain": "Tempo",
@@ -65292,7 +65755,7 @@
     ],
     "shortName": "tempo-presto",
     "status": "active",
-    "tvl": 158502864.41410187
+    "tvl": 166181639.10874194
   },
   "42170": {
     "chain": "ETH",
@@ -65379,7 +65842,7 @@
       }
     ],
     "shortName": "arb-nova",
-    "tvl": 297552.3858399727
+    "tvl": 281123.1613265527
   },
   "422": {
     "chain": "VRD",
@@ -65457,6 +65920,11 @@
         "name": "blockscout",
         "standard": "EIP3091",
         "url": "https://celo.blockscout.com"
+      },
+      {
+        "name": "Codex Scan",
+        "standard": "EIP3091",
+        "url": "https://scan.codex.io/celo"
       }
     ],
     "faucets": [],
@@ -65536,7 +66004,7 @@
       }
     ],
     "shortName": "celo",
-    "tvl": 14779377.225382833
+    "tvl": 14370051.644739736
   },
   "42261": {
     "chain": "Emerald",
@@ -65575,7 +66043,7 @@
     ],
     "shortName": "emerald-testnet",
     "slip44": 1,
-    "tvl": 193596.00299555634
+    "tvl": 185649.98491532885
   },
   "42262": {
     "chain": "Emerald",
@@ -65624,7 +66092,7 @@
       }
     ],
     "shortName": "emerald",
-    "tvl": 193596.00299555634
+    "tvl": 185649.98491532885
   },
   "4227": {
     "chain": "Hashfire Testnet",
@@ -66000,7 +66468,7 @@
     ],
     "shortName": "tempo-moderato",
     "status": "active",
-    "tvl": 158502864.41410187
+    "tvl": 166181639.10874194
   },
   "425": {
     "chain": "STEN",
@@ -66225,7 +66693,7 @@
     ],
     "shortName": "ZKFair-Mainnet",
     "title": "ZKFair Mainnet",
-    "tvl": 84691.37319153614
+    "tvl": 84656.40622346316
   },
   "4278608": {
     "chain": "Arcadia",
@@ -66302,7 +66770,7 @@
       }
     ],
     "shortName": "etlk",
-    "tvl": 19860672.93753081
+    "tvl": 19800527.87835749
   },
   "428": {
     "chain": "Geso Verse",
@@ -66445,6 +66913,26 @@
     "shortName": "zuuxchain",
     "title": "Zuux chain testnet",
     "tvl": 0
+  },
+  "428428": {
+    "chain": "ICT",
+    "chainId": 428428,
+    "faucets": [],
+    "infoURL": "https://incentium.org",
+    "isTestnet": false,
+    "name": "Incentium",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "Incentium",
+      "symbol": "ICT"
+    },
+    "networkId": 428428,
+    "rpc": [
+      {
+        "url": "https://evm.incentium.org"
+      }
+    ],
+    "shortName": "ict"
   },
   "42888": {
     "chain": "ETH",
@@ -66623,7 +67111,7 @@
     "faucets": [],
     "infoURL": "https://layerzero.network",
     "isTestnet": true,
-    "name": "Zero Beacon Testnet",
+    "name": "Zero [Beacon Chain] Testnet",
     "nativeCurrency": {
       "decimals": 18,
       "name": "ZRO",
@@ -66641,7 +67129,7 @@
     "faucets": [],
     "infoURL": "https://layerzero.network",
     "isTestnet": true,
-    "name": "Zero System Zone Testnet",
+    "name": "Zero [System Zone] Testnet",
     "nativeCurrency": {
       "decimals": 18,
       "name": "ZRO",
@@ -66655,29 +67143,45 @@
   "43002": {
     "chain": "ZERO",
     "chainId": 43002,
-    "explorers": [],
+    "explorers": [
+      {
+        "name": "Zero EVM Zone Testnet Explorer",
+        "standard": "EIP3091",
+        "url": "https://testnet.explorer.evm.zero.layerzero.network"
+      }
+    ],
     "faucets": [],
     "infoURL": "https://layerzero.network",
     "isTestnet": true,
-    "name": "Zero Interop Zone Testnet",
+    "name": "Zero [EVM Zone] Testnet",
     "nativeCurrency": {
       "decimals": 18,
       "name": "ZRO",
       "symbol": "ZRO"
     },
     "networkId": 43002,
-    "rpc": [],
-    "shortName": "zero-interop-testnet",
+    "rpc": [
+      {
+        "url": "https://public.testnet.evm.zero.layerzero.network"
+      }
+    ],
+    "shortName": "zero-evm-testnet",
     "tvl": 0
   },
   "43003": {
     "chain": "ZERO",
     "chainId": 43003,
-    "explorers": [],
+    "explorers": [
+      {
+        "name": "Zero ATLAS Testnet Explorer",
+        "standard": "EIP3091",
+        "url": "https://testnet.explorer.atlas.layerzero.network"
+      }
+    ],
     "faucets": [],
     "infoURL": "https://layerzero.network",
     "isTestnet": true,
-    "name": "LayerZero ATLAS Testnet",
+    "name": "Zero [ATLAS] Testnet",
     "nativeCurrency": {
       "decimals": 18,
       "name": "ZRO",
@@ -66695,7 +67199,7 @@
     "faucets": [],
     "infoURL": "https://layerzero.network",
     "isTestnet": true,
-    "name": "Zero Private Zone Testnet",
+    "name": "Zero [Payments Zone] Testnet",
     "nativeCurrency": {
       "decimals": 18,
       "name": "ZRO",
@@ -66703,7 +67207,7 @@
     },
     "networkId": 43004,
     "rpc": [],
-    "shortName": "zero-private-testnet",
+    "shortName": "zero-payments-testnet",
     "tvl": 0
   },
   "43110": {
@@ -66785,7 +67289,7 @@
     ],
     "shortName": "hemi",
     "status": "active",
-    "tvl": 935517.6987317166
+    "tvl": 839107.6019839363
   },
   "43113": {
     "chain": "AVAX",
@@ -66862,7 +67366,7 @@
     ],
     "shortName": "Fuji",
     "slip44": 1,
-    "tvl": 1136273724.1495032
+    "tvl": 979276335.979567
   },
   "43114": {
     "chain": "AVAX",
@@ -67020,7 +67524,7 @@
     ],
     "shortName": "avax",
     "slip44": 9005,
-    "tvl": 1136273724.1495032
+    "tvl": 979276335.979567
   },
   "431140": {
     "chain": "Unified",
@@ -67181,7 +67685,7 @@
     ],
     "shortName": "dexalot-testnet",
     "slip44": 1,
-    "tvl": 2382680.826184991
+    "tvl": 2398785.4047362925
   },
   "432204": {
     "chain": "DEXALOT",
@@ -67215,7 +67719,7 @@
       }
     ],
     "shortName": "dexalot",
-    "tvl": 2382680.826184991
+    "tvl": 2398785.4047362925
   },
   "4326": {
     "chain": "MEGA",
@@ -67276,7 +67780,7 @@
       }
     ],
     "shortName": "megaeth",
-    "tvl": 8906216.61752565
+    "tvl": 7944562.478412657
   },
   "433": {
     "chain": "Dchain",
@@ -67360,7 +67864,7 @@
       }
     ],
     "shortName": "beam",
-    "tvl": 1374859.8378552613
+    "tvl": 1333757.6525433422
   },
   "434": {
     "chain": "BYC",
@@ -67611,7 +68115,7 @@
     ],
     "shortName": "ZKFair-Testnet",
     "slip44": 1,
-    "tvl": 84691.37319153614
+    "tvl": 84656.40622346316
   },
   "44": {
     "chain": "crab",
@@ -68259,6 +68763,41 @@
     "title": "Deriw Devnet",
     "tvl": 0
   },
+  "444777": {
+    "chain": "ENK",
+    "chainId": 444777,
+    "faucets": [],
+    "infoURL": "https://entelekron.org",
+    "isTestnet": false,
+    "name": "EnteleKRON Mainnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "EnteleKRON",
+      "symbol": "ENK"
+    },
+    "networkId": 444777,
+    "rpc": [],
+    "shortName": "entelekron",
+    "status": "incubating"
+  },
+  "44477701": {
+    "chain": "ENK",
+    "chainId": 44477701,
+    "faucets": [],
+    "infoURL": "https://entelekron.org",
+    "isTestnet": true,
+    "name": "EnteleKRON Testnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "Test EnteleKRON",
+      "symbol": "tENK"
+    },
+    "networkId": 44477701,
+    "rpc": [],
+    "shortName": "entelekron-testnet",
+    "status": "incubating",
+    "tvl": 0
+  },
   "444900": {
     "chain": "WLK",
     "chainId": 444900,
@@ -68288,6 +68827,46 @@
     ],
     "shortName": "wlkt",
     "slip44": 1,
+    "tvl": 0
+  },
+  "445": {
+    "chain": "TSX",
+    "chainId": 445,
+    "explorers": [
+      {
+        "icon": "tsx",
+        "name": "TSX Explorer",
+        "standard": "EIP3091",
+        "url": "https://scan.tsx.network/testnet"
+      }
+    ],
+    "faucets": [
+      "https://tsx.network/faucet"
+    ],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "icon": "tsx",
+    "infoURL": "https://tsx.network",
+    "isTestnet": true,
+    "name": "TSX Testnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "TSX",
+      "symbol": "TSX"
+    },
+    "networkId": 445,
+    "rpc": [
+      {
+        "url": "https://testnet.tsx.network/rpc"
+      }
+    ],
+    "shortName": "tsx-testnet",
     "tvl": 0
   },
   "4457": {
@@ -68447,7 +69026,7 @@
       }
     ],
     "shortName": "HYDRA",
-    "tvl": 22831.946267261184
+    "tvl": 29413.959467003282
   },
   "45": {
     "chain": "pangoro",
@@ -69084,6 +69663,43 @@
     ],
     "shortName": "SC"
   },
+  "454": {
+    "chain": "TSX",
+    "chainId": 454,
+    "explorers": [
+      {
+        "icon": "tsx",
+        "name": "TSX Explorer",
+        "standard": "EIP3091",
+        "url": "https://scan.tsx.network/bastion"
+      }
+    ],
+    "faucets": [],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "icon": "tsx",
+    "infoURL": "https://tsx.network",
+    "isTestnet": false,
+    "name": "TSX Bastion",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "TSX",
+      "symbol": "TSX"
+    },
+    "networkId": 454,
+    "rpc": [
+      {
+        "url": "https://bastion.tsx.network/rpc"
+      }
+    ],
+    "shortName": "tsx-bastion"
+  },
   "4544": {
     "chain": "Emoney",
     "chainId": 4544,
@@ -69213,6 +69829,43 @@
       }
     ],
     "shortName": "TRUMPCHAIN"
+  },
+  "455": {
+    "chain": "TSX",
+    "chainId": 455,
+    "explorers": [
+      {
+        "icon": "tsx",
+        "name": "TSX Explorer",
+        "standard": "EIP3091",
+        "url": "https://scan.tsx.network/horizon"
+      }
+    ],
+    "faucets": [],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "icon": "tsx",
+    "infoURL": "https://tsx.network",
+    "isTestnet": false,
+    "name": "TSX Horizon",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "TSX",
+      "symbol": "TSX"
+    },
+    "networkId": 455,
+    "rpc": [
+      {
+        "url": "https://horizon.tsx.network/rpc"
+      }
+    ],
+    "shortName": "tsx-horizon"
   },
   "45510": {
     "chain": "DEE",
@@ -69449,7 +70102,7 @@
       }
     ],
     "shortName": "darwinia",
-    "tvl": 32.2055666257634
+    "tvl": 25.77214497935914
   },
   "4611": {
     "chain": "hsphere-private-4611",
@@ -69962,6 +70615,38 @@
     "status": "active",
     "tvl": 0
   },
+  "46630022": {
+    "chain": "SPCX",
+    "chainId": 46630022,
+    "explorers": [
+      {
+        "name": "SPCX Chain Explorer",
+        "standard": "EIP3091",
+        "url": "https://explorer.spcxchain.network"
+      }
+    ],
+    "faucets": [],
+    "features": [
+      {
+        "name": "EIP155"
+      }
+    ],
+    "infoURL": "https://spcxchain.network",
+    "isTestnet": false,
+    "name": "SPCX Chain Mainnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "SPCX",
+      "symbol": "SPCX"
+    },
+    "networkId": 46630022,
+    "rpc": [
+      {
+        "url": "https://rpc.spcxchain.network"
+      }
+    ],
+    "shortName": "spcx"
+  },
   "46634": {
     "chain": "GNODI",
     "chainId": 46634,
@@ -70121,7 +70806,25 @@
       }
     ],
     "shortName": "iotex-mainnet",
-    "tvl": 1736691.7296837738
+    "tvl": 1413731.2570821752
+  },
+  "469": {
+    "chain": "SNRG",
+    "chainId": 469,
+    "faucets": [],
+    "icon": "synergy-network",
+    "infoURL": "https://synergy-network.io",
+    "isTestnet": false,
+    "name": "Synergy Mainnet-beta",
+    "nativeCurrency": {
+      "decimals": 9,
+      "name": "Synergy Coin",
+      "symbol": "SNRG"
+    },
+    "networkId": 469,
+    "rpc": [],
+    "shortName": "snrg",
+    "status": "incubating"
   },
   "4690": {
     "chain": "iotex.io",
@@ -70156,7 +70859,7 @@
     ],
     "shortName": "iotex-testnet",
     "slip44": 1,
-    "tvl": 1736691.7296837738
+    "tvl": 1413731.2570821752
   },
   "47": {
     "chain": "AIC",
@@ -70354,6 +71057,42 @@
     ],
     "shortName": "oc"
   },
+  "4747": {
+    "chain": "DAGR",
+    "chainId": 4747,
+    "faucets": [],
+    "infoURL": "https://dagrex.net",
+    "isTestnet": false,
+    "name": "DAGREX Mainnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "DAGREX",
+      "symbol": "DAGR"
+    },
+    "networkId": 4747,
+    "rpc": [],
+    "shortName": "dagr",
+    "status": "incubating"
+  },
+  "47470": {
+    "chain": "DAGR",
+    "chainId": 47470,
+    "faucets": [],
+    "infoURL": "https://dagrex.net",
+    "isTestnet": true,
+    "name": "DAGREX Testnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "DAGREX Testnet",
+      "symbol": "tDAGR"
+    },
+    "networkId": 47470,
+    "rpc": [],
+    "shortName": "dagr-testnet",
+    "slip44": 1,
+    "status": "incubating",
+    "tvl": 0
+  },
   "475": {
     "chain": "zkXPLA",
     "chainId": 475,
@@ -70495,7 +71234,7 @@
     ],
     "shortName": "neox-mainnet",
     "status": "active",
-    "tvl": 3021.6719335711286
+    "tvl": 2964.904976115148
   },
   "478": {
     "chain": "form",
@@ -71025,7 +71764,7 @@
       }
     ],
     "shortName": "campmainnet",
-    "tvl": 73.35703500556032
+    "tvl": 71.60084120320876
   },
   "4848": {
     "chain": "BSURE",
@@ -71375,7 +72114,7 @@
       }
     ],
     "shortName": "zircuit-mainnet",
-    "tvl": 5704862.826350733
+    "tvl": 5165708.046098065
   },
   "4893": {
     "chain": "GC",
@@ -71837,7 +72576,7 @@
     ],
     "shortName": "tnrg",
     "slip44": 1,
-    "tvl": 29951.310177916526
+    "tvl": 29366.28242708796
   },
   "499": {
     "chain": "RUPX",
@@ -72047,7 +72786,7 @@
       }
     ],
     "shortName": "xdc",
-    "tvl": 8217721.420722968
+    "tvl": 7754676.011544478
   },
   "500": {
     "chain": "CAM",
@@ -72203,7 +72942,7 @@
       }
     ],
     "shortName": "mantle",
-    "tvl": 187307828.92763284
+    "tvl": 176906194.60802802
   },
   "50000": {
     "chain": "Citronus",
@@ -72298,7 +73037,7 @@
     ],
     "shortName": "mnt-hoodi",
     "slip44": 1,
-    "tvl": 187307828.92763284
+    "tvl": 176906194.60802802
   },
   "50005": {
     "chain": "Yooldo Verse",
@@ -72407,7 +73146,7 @@
     ],
     "shortName": "mantle-testnet",
     "slip44": 1,
-    "tvl": 187307828.92763284
+    "tvl": 176906194.60802802
   },
   "5002": {
     "chain": "Treasurenet Mainnet Alpha",
@@ -72599,7 +73338,7 @@
     ],
     "shortName": "mnt-sep",
     "slip44": 1,
-    "tvl": 187307828.92763284
+    "tvl": 176906194.60802802
   },
   "5005": {
     "chain": "Treasurenet Testnet",
@@ -72732,7 +73471,7 @@
       }
     ],
     "shortName": "sophon",
-    "tvl": 2118568.4813121664
+    "tvl": 17609.33052058023
   },
   "5031": {
     "chain": "SOMNIA",
@@ -72781,7 +73520,7 @@
       }
     ],
     "shortName": "Somnia",
-    "tvl": 1287439.6853607853
+    "tvl": 883329.7053890647
   },
   "50312": {
     "chain": "Somnia",
@@ -72825,7 +73564,7 @@
       }
     ],
     "shortName": "SomniaTestnet",
-    "tvl": 1287439.6853607853
+    "tvl": 883329.7053890647
   },
   "50341": {
     "chain": "ETH",
@@ -73110,7 +73849,7 @@
       }
     ],
     "shortName": "arc",
-    "tvl": 790296958.8660188
+    "tvl": 745430206.1535455
   },
   "5042002": {
     "chain": "arc-testnet",
@@ -73158,7 +73897,7 @@
       }
     ],
     "shortName": "arc-testnet",
-    "tvl": 790296958.8660188
+    "tvl": 745430206.1535455
   },
   "504441": {
     "chain": "PDA",
@@ -74170,7 +74909,7 @@
       }
     ],
     "shortName": "citrea-testnet",
-    "tvl": 13175403.541128581
+    "tvl": 11969933.764470465
   },
   "51178": {
     "chain": "ETH",
@@ -74734,32 +75473,6 @@
     ],
     "shortName": "tlc"
   },
-  "51888": {
-    "chain": "Memento",
-    "chainId": 51888,
-    "explorers": [],
-    "faucets": [],
-    "features": [
-      {
-        "name": "EIP155"
-      }
-    ],
-    "infoURL": "",
-    "isTestnet": false,
-    "name": "Memento Mainnet",
-    "nativeCurrency": {
-      "decimals": 18,
-      "name": "Ether",
-      "symbol": "ETH"
-    },
-    "networkId": 51888,
-    "rpc": [
-      {
-        "url": "https://rpc.mementoblockchain.com"
-      }
-    ],
-    "shortName": "memento-mainnet"
-  },
   "5197": {
     "chain": "ESN",
     "chainId": 5197,
@@ -74963,7 +75676,7 @@
       }
     ],
     "shortName": "etn-mainnet",
-    "tvl": 139296.39627079738
+    "tvl": 123841.80264888777
   },
   "5201420": {
     "chain": "Electroneum",
@@ -75009,7 +75722,7 @@
     ],
     "shortName": "etn-testnet",
     "slip44": 1,
-    "tvl": 139296.39627079738
+    "tvl": 123841.80264888777
   },
   "52027071": {
     "chain": "DTBC",
@@ -75226,6 +75939,62 @@
       }
     ],
     "shortName": "hmnd"
+  },
+  "52401": {
+    "chain": "QU",
+    "chainId": 52401,
+    "explorers": [
+      {
+        "name": "Quinvium Explorer",
+        "standard": "EIP3091",
+        "url": "https://explorer.quinvium.com"
+      }
+    ],
+    "faucets": [],
+    "infoURL": "https://quinvium.com",
+    "isTestnet": false,
+    "name": "Quinvium",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "Quinvium",
+      "symbol": "QU"
+    },
+    "networkId": 52401,
+    "rpc": [
+      {
+        "url": "https://rpc.quinvium.com"
+      }
+    ],
+    "shortName": "qu"
+  },
+  "52402": {
+    "chain": "QU",
+    "chainId": 52402,
+    "explorers": [
+      {
+        "name": "Quinvium Testnet Explorer",
+        "standard": "EIP3091",
+        "url": "https://testnet.quinvium.com"
+      }
+    ],
+    "faucets": [],
+    "infoURL": "https://quinvium.com",
+    "isTestnet": true,
+    "name": "Quinvium Testnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "Quinvium Testnet",
+      "symbol": "tQU"
+    },
+    "networkId": 52402,
+    "rpc": [
+      {
+        "url": "https://rpc1.quinvium.com"
+      }
+    ],
+    "shortName": "qu-test",
+    "slip44": 1,
+    "tvl": 0
   },
   "524287": {
     "chain": "MRSN",
@@ -75528,7 +76297,7 @@
       }
     ],
     "shortName": "sophon-testnet",
-    "tvl": 2118568.4813121664
+    "tvl": 17609.33052058023
   },
   "531050204": {
     "chain": "Sophon OS",
@@ -76049,7 +76818,7 @@
     "shortName": "scr-sepolia",
     "slip44": 1,
     "status": "active",
-    "tvl": 5581718.85284682
+    "tvl": 4812638.40741023
   },
   "534352": {
     "chain": "ETH",
@@ -76099,9 +76868,6 @@
         "url": "https://rpc.scroll.io"
       },
       {
-        "url": "https://rpc-scroll.icecreamswap.com"
-      },
-      {
         "tracking": "limited",
         "url": "https://scroll-mainnet.public.blastapi.io"
       },
@@ -76124,10 +76890,6 @@
       {
         "tracking": "limited",
         "url": "https://scroll-public.nodies.app"
-      },
-      {
-        "tracking": "none",
-        "url": "https://endpoints.omniatech.io/v1/scroll/mainnet/public"
       },
       {
         "tracking": "none",
@@ -76179,7 +76941,7 @@
     ],
     "shortName": "scr",
     "status": "active",
-    "tvl": 5581718.85284682
+    "tvl": 4812638.40741023
   },
   "53456": {
     "chain": "BirdLayer",
@@ -76476,6 +77238,24 @@
       }
     ],
     "shortName": "supra-devnet",
+    "tvl": 0
+  },
+  "535618": {
+    "chain": "eCEFA",
+    "chainId": 535618,
+    "faucets": [],
+    "infoURL": "https://cefa.app",
+    "isTestnet": true,
+    "name": "eCEFACHAIN Testnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "tECEFA",
+      "symbol": "tECEFA"
+    },
+    "networkId": 535618,
+    "rpc": [],
+    "shortName": "ecefa-testnet",
+    "status": "incubating",
     "tvl": 0
   },
   "537": {
@@ -77102,7 +77882,7 @@
       }
     ],
     "shortName": "flow-testnet",
-    "tvl": 13354041.302950772
+    "tvl": 12263272.725082329
   },
   "54635": {
     "chain": "MST",
@@ -78686,7 +79466,7 @@
     ],
     "shortName": "bnb",
     "slip44": 714,
-    "tvl": 5933127700.639623
+    "tvl": 5352401410.102272
   },
   "560000": {
     "chain": "HETU",
@@ -78798,14 +79578,6 @@
         "url": "https://rpc.hoodi.ethpandaops.io"
       },
       {
-        "tracking": "none",
-        "url": "https://0xrpc.io/hoodi"
-      },
-      {
-        "tracking": "none",
-        "url": "wss://0xrpc.io/hoodi"
-      },
-      {
         "tracking": "yes",
         "url": "https://ethereum-hoodi.gateway.tatum.io"
       },
@@ -78817,7 +79589,7 @@
     "shortName": "hoe",
     "slip44": 1,
     "title": "Ethereum Testnet Hoodi",
-    "tvl": 79643400032.46054
+    "tvl": 74058106550.64998
   },
   "56026": {
     "chain": "Lambda Chain",
@@ -78917,7 +79689,7 @@
     ],
     "shortName": "obnbt",
     "slip44": 1,
-    "tvl": 928381.1964054292
+    "tvl": 880208.388299777
   },
   "5615": {
     "chain": "Arcturus",
@@ -79666,7 +80438,7 @@
       }
     ],
     "shortName": "sys-rollux",
-    "tvl": 45418.24881609693
+    "tvl": 44384.050761915394
   },
   "5700": {
     "chain": "SYS",
@@ -79759,7 +80531,7 @@
     ],
     "shortName": "tsys-rollux",
     "slip44": 1,
-    "tvl": 45418.24881609693
+    "tvl": 44384.050761915394
   },
   "57054": {
     "chain": "blaze-testnet",
@@ -79940,7 +80712,7 @@
     ],
     "shortName": "ink",
     "status": "active",
-    "tvl": 1962222173.7394261
+    "tvl": 1875184175.5562742
   },
   "571": {
     "chain": "MTC",
@@ -80323,7 +81095,7 @@
       }
     ],
     "shortName": "OntologyMainnet",
-    "tvl": 1041.8181759271092
+    "tvl": 1027.5420413265774
   },
   "5800": {
     "chain": "TBURN",
@@ -80545,7 +81317,7 @@
     ],
     "shortName": "OntologyTestnet",
     "slip44": 1,
-    "tvl": 1041.8181759271092
+    "tvl": 1027.5420413265774
   },
   "5858": {
     "chain": "ChangChain",
@@ -80869,7 +81641,7 @@
     "slip44": 1,
     "status": "active",
     "title": "Linea Goerli Testnet",
-    "tvl": 30664502.087034393
+    "tvl": 27859120.958933257
   },
   "59141": {
     "chain": "ETH",
@@ -80946,7 +81718,7 @@
     "slip44": 1,
     "status": "active",
     "title": "Linea Sepolia Testnet",
-    "tvl": 30664502.087034393
+    "tvl": 27859120.958933257
   },
   "59144": {
     "chain": "ETH",
@@ -80964,6 +81736,11 @@
         "name": "Blockscout",
         "standard": "EIP3091",
         "url": "https://explorer.linea.build"
+      },
+      {
+        "name": "Codex Scan",
+        "standard": "EIP3091",
+        "url": "https://scan.codex.io/linea"
       }
     ],
     "faucets": [],
@@ -81001,10 +81778,6 @@
       {
         "tracking": "none",
         "url": "https://linea.drpc.org"
-      },
-      {
-        "tracking": "none",
-        "url": "https://linea.decubate.com"
       },
       {
         "tracking": "limited",
@@ -81054,7 +81827,7 @@
     "shortName": "linea",
     "status": "active",
     "title": "Linea Mainnet",
-    "tvl": 30664502.087034393
+    "tvl": 27859120.958933257
   },
   "592": {
     "chain": "ASTR",
@@ -81137,7 +81910,7 @@
       }
     ],
     "shortName": "astr",
-    "tvl": 2180092.644830377
+    "tvl": 2071921.3968397402
   },
   "595": {
     "chain": "mACA",
@@ -81365,7 +82138,7 @@
     ],
     "shortName": "go",
     "slip44": 6060,
-    "tvl": 6419.910611255624
+    "tvl": 6418.682152248848
   },
   "600": {
     "chain": "MeshTestChain",
@@ -82042,7 +82815,7 @@
     ],
     "shortName": "bob",
     "status": "active",
-    "tvl": 4541382.174778812
+    "tvl": 3859230.4081084537
   },
   "60850": {
     "chain": "perennialSepolia",
@@ -82153,19 +82926,15 @@
       },
       {
         "tracking": "none",
-        "url": "https://0xrpc.io/etc"
-      },
-      {
-        "tracking": "none",
-        "url": "wss://0xrpc.io/etc"
-      },
-      {
-        "tracking": "none",
         "url": "https://ethereum-classic-mainnet.gateway.tatum.io"
       },
       {
         "tracking": "limited",
         "url": "https://rpc.swiftnodes.io/rpc/etc"
+      },
+      {
+        "tracking": "yes",
+        "url": "https://rpc.classix.dev"
       },
       {
         "url": "https://etc.rivet.link"
@@ -82188,7 +82957,7 @@
     "slip44": 61,
     "status": "active",
     "title": "Ethereum Classic Mainnet",
-    "tvl": 91038.22312380315
+    "tvl": 52815.43178322247
   },
   "610": {
     "chain": "Darwin",
@@ -82981,7 +83750,7 @@
       }
     ],
     "shortName": "Etica",
-    "tvl": 1314.9504238172626
+    "tvl": 502.6934878737433
   },
   "619": {
     "chain": "Skynet",
@@ -83988,14 +84757,6 @@
       {
         "tracking": "limited",
         "url": "https://geth-mordor.etc-network.info"
-      },
-      {
-        "tracking": "none",
-        "url": "https://0xrpc.io/mordor"
-      },
-      {
-        "tracking": "none",
-        "url": "wss://0xrpc.io/mordor"
       }
     ],
     "shortName": "metc",
@@ -84370,7 +85131,7 @@
     ],
     "shortName": "megaeth-testnet",
     "status": "active",
-    "tvl": 8906216.61752565
+    "tvl": 7944562.478412657
   },
   "6359": {
     "chain": "LRB",
@@ -84637,11 +85398,12 @@
         "icon": "https://galdrionscan.com/logo.png",
         "name": "GaldrionScan Testnet",
         "standard": "EIP3091",
-        "url": "https://galdrionscan.com"
+        "url": "https://testnet.galdrionscan.com"
       }
     ],
     "faucets": [
-      "https://galdrionscan.com/faucet"
+      "https://galdrion.com/pioneer/",
+      "https://testnet.galdrionscan.com/#/faucet"
     ],
     "features": [
       {
@@ -84855,7 +85617,7 @@
       }
     ],
     "shortName": "ace",
-    "tvl": 15783.522642670727
+    "tvl": 26.402971452207765
   },
   "648529": {
     "chain": "MDX",
@@ -85477,7 +86239,7 @@
       }
     ],
     "shortName": "edu-chain-testnet",
-    "tvl": 702.9396640605153
+    "tvl": 739.1936805297325
   },
   "6565": {
     "chain": "FOX",
@@ -86324,7 +87086,7 @@
     ],
     "shortName": "hela-testnet",
     "slip44": 1,
-    "tvl": 64.04370007347
+    "tvl": 139.28253366496
   },
   "667": {
     "chain": "LAOS",
@@ -86674,12 +87436,18 @@
   "6714": {
     "chain": "ANUBIS",
     "chainId": 6714,
+    "chainSlug": "anubis",
     "explorers": [
       {
         "icon": "https://browser.anubispace.org/images/anubis_icon_800.png",
-        "name": "browser",
+        "name": "Blockscout",
         "standard": "EIP3091",
         "url": "https://browser.anubispace.org"
+      },
+      {
+        "name": "AnubisScan",
+        "standard": "EIP3091",
+        "url": "https://anubisscan.io"
       }
     ],
     "faucets": [],
@@ -86692,7 +87460,7 @@
       }
     ],
     "icon": "https://browser.anubispace.org/images/anubis_icon_800.png",
-    "infoURL": "https://docs.anubispace.org",
+    "infoURL": "https://anubischain.ai",
     "isTestnet": false,
     "name": "ANUBIS Mainnet",
     "nativeCurrency": {
@@ -86706,7 +87474,8 @@
         "url": "https://rpc.anubispace.org"
       }
     ],
-    "shortName": "anubi"
+    "shortName": "anubi",
+    "tvl": 417883732.01317966
   },
   "6736": {
     "chain": "VEX",
@@ -87350,7 +88119,7 @@
       {
         "name": "Gensyn Mainnet Explorer",
         "standard": "EIP3091",
-        "url": "https://gensyn-mainnet.explorer.alchemy.com"
+        "url": "https://explorer-gensyn-mainnet.t.conduit.xyz"
       }
     ],
     "faucets": [],
@@ -87375,7 +88144,7 @@
     },
     "rpc": [
       {
-        "url": "https://gensyn-mainnet.g.alchemy.com/public"
+        "url": "https://rpc-gensyn-mainnet.t.conduit.xyz"
       }
     ],
     "shortName": "gensyn-mainnet",
@@ -87661,7 +88430,7 @@
     ],
     "shortName": "pharos-testnet",
     "title": "Pharos Testnet",
-    "tvl": 161427744.39449945
+    "tvl": 194884931.19892547
   },
   "688689": {
     "chain": "Pharos",
@@ -87832,7 +88601,7 @@
       }
     ],
     "shortName": "cataclysm-1",
-    "tvl": 302106.32708314306
+    "tvl": 282798.09880596545
   },
   "69000": {
     "chain": "ETH",
@@ -88367,7 +89136,7 @@
     ],
     "shortName": "Matchain",
     "slip44": 714,
-    "tvl": 16811.1595628738
+    "tvl": 15001.718524828451
   },
   "698369": {
     "chain": "Primea Network Mainnet",
@@ -88428,7 +89197,7 @@
       }
     ],
     "shortName": "tMatchain",
-    "tvl": 16811.1595628738
+    "tvl": 15001.718524828451
   },
   "69923": {
     "chain": "ILY",
@@ -88673,7 +89442,7 @@
     ],
     "shortName": "zetachain-mainnet",
     "status": "active",
-    "tvl": 220183.48977273813
+    "tvl": 258502.8435896417
   },
   "70000": {
     "chain": "Thinkium",
@@ -88926,7 +89695,7 @@
     "shortName": "zetachain-testnet",
     "slip44": 1,
     "status": "active",
-    "tvl": 220183.48977273813
+    "tvl": 258502.8435896417
   },
   "7007": {
     "chain": "BSTC",
@@ -89051,6 +89820,41 @@
       }
     ],
     "shortName": "TKM103"
+  },
+  "7011": {
+    "chain": "LLTC",
+    "chainId": 7011,
+    "explorers": [
+      {
+        "name": "LinkLooot BlockScan",
+        "standard": "EIP3091",
+        "url": "https://scan.linklooot.com"
+      }
+    ],
+    "faucets": [],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "infoURL": "https://linklooot.com",
+    "isTestnet": false,
+    "name": "LinkLooot Mainnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "LinkLooot",
+      "symbol": "LLTC"
+    },
+    "networkId": 7011,
+    "rpc": [
+      {
+        "url": "https://rpc.linklooot.com"
+      }
+    ],
+    "shortName": "lltc"
   },
   "7027": {
     "chain": "ella",
@@ -90311,7 +91115,7 @@
       }
     ],
     "shortName": "eden",
-    "tvl": 3454.176295879669
+    "tvl": 3024.991400487065
   },
   "71401": {
     "chain": "GWT",
@@ -90651,7 +91455,7 @@
       }
     ],
     "shortName": "xsat",
-    "tvl": 250.521588
+    "tvl": 208.1429544
   },
   "72020": {
     "chain": "EAV7",
@@ -91392,7 +92196,7 @@
       }
     ],
     "shortName": "RLS",
-    "tvl": 48254.39315443351
+    "tvl": 50155.21155939956
   },
   "72992": {
     "chain": "Grok",
@@ -92442,7 +93246,7 @@
     ],
     "shortName": "hemi-sep",
     "status": "active",
-    "tvl": 935517.6987317166
+    "tvl": 839107.6019839363
   },
   "7447": {
     "chain": "TOKCLAW",
@@ -92511,7 +93315,7 @@
       }
     ],
     "shortName": "flow-mainnet",
-    "tvl": 13354041.302950772
+    "tvl": 12263272.725082329
   },
   "7474": {
     "chain": "LBT",
@@ -92630,7 +93434,7 @@
       }
     ],
     "shortName": "katana",
-    "tvl": 60018276.67674994
+    "tvl": 55497706.109329656
   },
   "7484": {
     "chain": "Raba",
@@ -93153,7 +93957,7 @@
       }
     ],
     "shortName": "cyeth",
-    "tvl": 671237.389170879
+    "tvl": 597843.6036610095
   },
   "756689": {
     "chain": "PAYSCAN CHAIN",
@@ -93332,6 +94136,38 @@
     ],
     "shortName": "adil"
   },
+  "7599": {
+    "chain": "SKYX",
+    "chainId": 7599,
+    "faucets": [],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "icon": "skyx",
+    "infoURL": "https://pro.skytradepro.com",
+    "isTestnet": false,
+    "name": "SkyX Network",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "SKYX",
+      "symbol": "SKYX"
+    },
+    "networkId": 7599,
+    "rpc": [
+      {
+        "url": "https://evm-rpc.skytradepro.com"
+      },
+      {
+        "url": "wss://evm-rpc.skytradepro.com/ws"
+      }
+    ],
+    "shortName": "skyx"
+  },
   "76": {
     "chain": "MIX",
     "chainId": 76,
@@ -93489,7 +94325,7 @@
       }
     ],
     "shortName": "inksepolia",
-    "tvl": 1962222173.7394261
+    "tvl": 1875184175.5562742
   },
   "763375": {
     "chain": "Surge Testnet",
@@ -93928,6 +94764,36 @@
     "slip44": 1,
     "status": "incubating",
     "tvl": 0
+  },
+  "76857769": {
+    "chain": "LUMERA",
+    "chainId": 76857769,
+    "faucets": [],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "icon": "lumera",
+    "infoURL": "https://lumera.io",
+    "isTestnet": false,
+    "name": "Lumera",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "Lumera",
+      "symbol": "LUME"
+    },
+    "networkId": 76857769,
+    "rpc": [
+      {
+        "url": "https://evm-rpc.lumera.io"
+      }
+    ],
+    "shortName": "lumera",
+    "slip44": 60
   },
   "77": {
     "chain": "POA",
@@ -94917,11 +95783,6 @@
       "symbol": "VYO"
     },
     "networkId": 7771777,
-    "parent": {
-      "bridges": [],
-      "chain": "eip155-43114",
-      "type": "L2"
-    },
     "rpc": [
       {
         "url": "https://rpc-gw-1.vyoscan.com/ext/bc/2t51dXsuxUvd9teY9TKEJmgxmxMk3CRF88UYTA4HQgjeYZqzSX/rpc"
@@ -95029,11 +95890,6 @@
       "symbol": "VYO"
     },
     "networkId": 7773777,
-    "parent": {
-      "bridges": [],
-      "chain": "eip155-43114",
-      "type": "L2"
-    },
     "rpc": [
       {
         "url": "https://rpc-gw-1.vyoscan.com/ext/bc/2RyzsmGypNQZPby1miwMMV8spTvhgd9qd2peNRzU1mErUQqSSw/rpc"
@@ -95175,6 +96031,23 @@
     "shortName": "ttl",
     "status": "active"
   },
+  "77770": {
+    "chain": "eCEFA",
+    "chainId": 77770,
+    "faucets": [],
+    "infoURL": "https://cefa.app",
+    "isTestnet": false,
+    "name": "eCEFACHAIN Mainnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "eCEFA",
+      "symbol": "eCEFA"
+    },
+    "networkId": 77770,
+    "rpc": [],
+    "shortName": "ecefa",
+    "status": "incubating"
+  },
   "77777": {
     "chain": "Toronet",
     "chainId": 77777,
@@ -95287,6 +96160,11 @@
         "name": "Zora Network Explorer",
         "standard": "EIP3091",
         "url": "https://explorer.zora.energy"
+      },
+      {
+        "name": "Codex Scan",
+        "standard": "EIP3091",
+        "url": "https://scan.codex.io/zora"
       }
     ],
     "faucets": [],
@@ -95329,7 +96207,7 @@
       }
     ],
     "shortName": "zora",
-    "tvl": 32278.881837767003
+    "tvl": 29747.12543207877
   },
   "77777777": {
     "chain": "CRYPTOS",
@@ -96127,44 +97005,6 @@
     "shortName": "autheo-Test-Chain",
     "tvl": 0
   },
-  "786": {
-    "chain": "MAAL",
-    "chainId": 786,
-    "explorers": [
-      {
-        "name": "maalscan",
-        "standard": "EIP3091",
-        "url": "https://maalscan.io"
-      }
-    ],
-    "faucets": [],
-    "icon": "maal",
-    "infoURL": "https://www.maalchain.com/",
-    "isTestnet": false,
-    "name": "MAAL Chain",
-    "nativeCurrency": {
-      "decimals": 18,
-      "name": "MAAL",
-      "symbol": "MAAL"
-    },
-    "networkId": 786,
-    "rpc": [
-      {
-        "url": "https://node1-mainnet.maalscan.io"
-      },
-      {
-        "url": "https://node2-mainnet.maalscan.io"
-      },
-      {
-        "url": "https://node3-mainnet.maalscan.io"
-      },
-      {
-        "tracking": "yes",
-        "url": "https://786.rpc.thirdweb.com"
-      }
-    ],
-    "shortName": "maal"
-  },
   "7860": {
     "chain": "MaalChain Testnet",
     "chainId": 7860,
@@ -96541,6 +97381,37 @@
     "shortName": "nvnm-testnet",
     "slip44": 1,
     "tvl": 0
+  },
+  "7872": {
+    "chain": "NVNM",
+    "chainId": 7872,
+    "explorers": [
+      {
+        "name": "NVNM Scan",
+        "standard": "EIP3091",
+        "url": "https://scan.nvnm.mainnet.nvnmchain.io"
+      }
+    ],
+    "icon": "nvnm",
+    "infoURL": "https://www.nvnmchain.io",
+    "isTestnet": false,
+    "name": "NVNM Chain Mainnet",
+    "nativeCurrency": {
+      "decimals": 6,
+      "name": "NVNM USD",
+      "symbol": "nUSD"
+    },
+    "networkId": 7872,
+    "rpc": [
+      {
+        "url": "https://rpc.nvnm.mainnet.nvnmchain.io"
+      },
+      {
+        "url": "wss://rpc.nvnm.mainnet.nvnmchain.io"
+      }
+    ],
+    "shortName": "nvnm-chain-mainnet",
+    "status": "active"
   },
   "787222": {
     "chain": "NVNM",
@@ -98377,7 +99248,7 @@
       }
     ],
     "shortName": "berachain",
-    "tvl": 55747005.138667576
+    "tvl": 48460514.76917723
   },
   "80096": {
     "chain": "HZC",
@@ -99072,7 +99943,7 @@
     ],
     "shortName": "bob-sepolia",
     "status": "active",
-    "tvl": 4541382.174778812
+    "tvl": 3859230.4081084537
   },
   "80888": {
     "chain": "onyx",
@@ -99232,7 +100103,7 @@
       }
     ],
     "shortName": "joc",
-    "tvl": 9.98585390771733
+    "tvl": 12.56655359231081
   },
   "810": {
     "chain": "haven1",
@@ -100147,6 +101018,11 @@
         "name": "Blast Explorer",
         "standard": "EIP3091",
         "url": "https://blastexplorer.io"
+      },
+      {
+        "name": "Codex Scan",
+        "standard": "EIP3091",
+        "url": "https://scan.codex.io/blast"
       }
     ],
     "faucets": [],
@@ -100786,7 +101662,7 @@
     ],
     "shortName": "kaia-mainnet",
     "slip44": 8217,
-    "tvl": 19424560.563669156
+    "tvl": 18358757.505129367
   },
   "822": {
     "chain": "Runic",
@@ -101882,7 +102758,7 @@
       }
     ],
     "shortName": "txsat",
-    "tvl": 250.521588
+    "tvl": 208.1429544
   },
   "84": {
     "chain": "LNQ",
@@ -102284,9 +103160,6 @@
         "url": "https://mainnet.base.org"
       },
       {
-        "url": "https://developer-access-mainnet.base.org"
-      },
-      {
         "url": "https://li-fi-base.intustechno.workers.dev/rpc"
       },
       {
@@ -102398,6 +103271,9 @@
         "url": "https://rpc.driftguard.live/base"
       },
       {
+        "url": "https://developer-access-mainnet.base.org"
+      },
+      {
         "url": "wss://base.gateway.tenderly.co"
       },
       {
@@ -102422,7 +103298,7 @@
     ],
     "shortName": "base",
     "status": "active",
-    "tvl": 7882013888.337846
+    "tvl": 6453261193.223646
   },
   "84531": {
     "chain": "ETH",
@@ -102493,7 +103369,7 @@
     ],
     "shortName": "basegor",
     "slip44": 1,
-    "tvl": 7882013888.337846
+    "tvl": 6453261193.223646
   },
   "84532": {
     "chain": "ETH",
@@ -102570,7 +103446,7 @@
     ],
     "shortName": "basesep",
     "slip44": 1,
-    "tvl": 7882013888.337846
+    "tvl": 6453261193.223646
   },
   "84538453": {
     "chain": "ETH",
@@ -103288,7 +104164,7 @@
       }
     ],
     "shortName": "hela",
-    "tvl": 64.04370007347
+    "tvl": 139.28253366496
   },
   "8678671": {
     "chain": "VPC",
@@ -104093,7 +104969,7 @@
     ],
     "shortName": "vic",
     "slip44": 889,
-    "tvl": 161892.62995340233
+    "tvl": 125892.00320187557
   },
   "880": {
     "chain": "ambroschain",
@@ -104125,6 +105001,84 @@
       }
     ],
     "shortName": "ambros"
+  },
+  "8800": {
+    "chain": "AZE",
+    "chainId": 8800,
+    "chainSlug": "azore",
+    "explorers": [
+      {
+        "icon": "blockscout",
+        "name": "Azorescan",
+        "standard": "EIP3091",
+        "url": "https://azorescan.com"
+      }
+    ],
+    "faucets": [],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "infoURL": "https://azorescan.com",
+    "isTestnet": false,
+    "name": "Azore Mainnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "Azore",
+      "symbol": "AZE"
+    },
+    "networkId": 8800,
+    "rpc": [
+      {
+        "url": "https://rpc-mainnet.azore.technology"
+      }
+    ],
+    "shortName": "aze"
+  },
+  "88001": {
+    "chain": "AZE",
+    "chainId": 88001,
+    "chainSlug": "azore",
+    "explorers": [
+      {
+        "icon": "blockscout",
+        "name": "Azorescan Floripa",
+        "standard": "EIP3091",
+        "url": "https://floripa.azorescan.com"
+      }
+    ],
+    "faucets": [
+      "https://faucet.azorescan.com"
+    ],
+    "features": [
+      {
+        "name": "EIP155"
+      },
+      {
+        "name": "EIP1559"
+      }
+    ],
+    "infoURL": "https://azorescan.com",
+    "isTestnet": true,
+    "name": "Azore Testnet Floripa",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "Azore",
+      "symbol": "AZE"
+    },
+    "networkId": 88001,
+    "rpc": [
+      {
+        "url": "https://rpc-testnet.azore.technology"
+      }
+    ],
+    "shortName": "aze-floripa",
+    "slip44": 1,
+    "tvl": 0
   },
   "88002": {
     "chain": "ETH",
@@ -104525,7 +105479,7 @@
     ],
     "shortName": "iotaevm",
     "title": "IOTA EVM",
-    "tvl": 271089.63757378614
+    "tvl": 226050.33819412944
   },
   "8825": {
     "chain": "QVTX",
@@ -104549,6 +105503,33 @@
       }
     ],
     "shortName": "qvtx"
+  },
+  "88288": {
+    "chain": "Memento",
+    "chainId": 88288,
+    "explorers": [],
+    "faucets": [],
+    "features": [
+      {
+        "name": "EIP155"
+      }
+    ],
+    "infoURL": "https://mementoblockchain.com",
+    "isTestnet": true,
+    "name": "Memento Testnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "Ether",
+      "symbol": "ETH"
+    },
+    "networkId": 88288,
+    "parent": {
+      "chain": "eip155-11155111",
+      "type": "L2"
+    },
+    "rpc": [],
+    "shortName": "memento-sepolia",
+    "tvl": 0
   },
   "8844": {
     "chain": "HYDRA",
@@ -104592,7 +105573,7 @@
       }
     ],
     "shortName": "THYDRA",
-    "tvl": 22831.946267261184
+    "tvl": 29413.959467003282
   },
   "8846": {
     "chain": "GDC",
@@ -104720,6 +105701,32 @@
       }
     ],
     "shortName": "INO"
+  },
+  "886229927": {
+    "chain": "Memento",
+    "chainId": 886229927,
+    "explorers": [],
+    "faucets": [],
+    "features": [
+      {
+        "name": "EIP155"
+      }
+    ],
+    "infoURL": "https://mementoblockchain.com",
+    "isTestnet": false,
+    "name": "Memento Mainnet",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "Ether",
+      "symbol": "ETH"
+    },
+    "networkId": 886229927,
+    "parent": {
+      "chain": "eip155-1",
+      "type": "L2"
+    },
+    "rpc": [],
+    "shortName": "memento"
   },
   "8866": {
     "chain": "SuperLumio",
@@ -104951,7 +105958,7 @@
     ],
     "shortName": "wan",
     "slip44": 5718350,
-    "tvl": 716467.1788646744
+    "tvl": 699335.58496096
   },
   "8880": {
     "chain": "UNQ",
@@ -105545,7 +106552,7 @@
       }
     ],
     "shortName": "chiliz",
-    "tvl": 871859.1240396431
+    "tvl": 719013.5083345482
   },
   "888882": {
     "chain": "REXX",
@@ -106083,7 +107090,7 @@
     ],
     "shortName": "vict",
     "slip44": 1,
-    "tvl": 161892.62995340233
+    "tvl": 125892.00320187557
   },
   "890": {
     "chain": "MARS",
@@ -106579,7 +107586,7 @@
       }
     ],
     "shortName": "quai",
-    "tvl": 170322.10222784028
+    "tvl": 166523.20703850352
   },
   "90": {
     "chain": "GAR",
@@ -108547,7 +109554,7 @@
     ],
     "shortName": "modesep",
     "slip44": 1,
-    "tvl": 1498944.6209019674
+    "tvl": 1326686.3205099457
   },
   "9194": {
     "chain": "XYB",
@@ -109601,7 +110608,7 @@
       }
     ],
     "shortName": "OAS_TEST",
-    "tvl": 188963.52194300393
+    "tvl": 168525.00709687095
   },
   "93747": {
     "chain": "StratoVM",
@@ -109907,7 +110914,7 @@
     "shortName": "t4pls",
     "slip44": 1,
     "status": "active",
-    "tvl": 44216650.98193521
+    "tvl": 39241943.5777224
   },
   "944": {
     "chain": "ZIG",
@@ -109981,7 +110988,7 @@
     ],
     "shortName": "bittensor-evm-testnet",
     "slip44": 1005,
-    "tvl": 359747.0292806347
+    "tvl": 376144.14297682326
   },
   "94524": {
     "chain": "XCHAIN",
@@ -110449,7 +111456,7 @@
       }
     ],
     "shortName": "kub",
-    "tvl": 3924733.513590162
+    "tvl": 4206295.93202063
   },
   "9601": {
     "chain": "KUB",
@@ -110735,7 +111742,7 @@
     ],
     "shortName": "bittensor-evm-mainnet",
     "slip44": 1005,
-    "tvl": 359747.0292806347
+    "tvl": 376144.14297682326
   },
   "96737205180": {
     "chain": "ALD",
@@ -111052,7 +112059,7 @@
     ],
     "shortName": "bnbt",
     "slip44": 1,
-    "tvl": 5933127700.639623
+    "tvl": 5352401410.102272
   },
   "970": {
     "chain": "Oort Mainnet",
@@ -111521,7 +112528,7 @@
       }
     ],
     "shortName": "plasma",
-    "tvl": 492420042.6926992
+    "tvl": 495089465.05573624
   },
   "97453": {
     "chain": "SIDRA",
@@ -111589,7 +112596,7 @@
     ],
     "shortName": "plasma-testnet",
     "testnet": true,
-    "tvl": 492420042.6926992
+    "tvl": 495089465.05573624
   },
   "974621": {
     "chain": "QTER",
@@ -111695,7 +112702,7 @@
     "shortName": "doma-testnet",
     "status": "active",
     "title": "Doma Testnet",
-    "tvl": 1312626.980017915
+    "tvl": 1283906.5050716081
   },
   "97477": {
     "chain": "ETH",
@@ -111740,7 +112747,7 @@
     "shortName": "doma",
     "status": "active",
     "title": "Doma",
-    "tvl": 1312626.980017915
+    "tvl": 1283906.5050716081
   },
   "97531": {
     "chain": "Green Chain",
@@ -111910,7 +112917,7 @@
       }
     ],
     "shortName": "pepu",
-    "tvl": 56858.99660029343
+    "tvl": 56359.385330343
   },
   "97766": {
     "chain": "MetaBenz CHAIN",
@@ -112802,7 +113809,7 @@
       }
     ],
     "shortName": "stable",
-    "tvl": 185263592.65403256
+    "tvl": 329924627.66733974
   },
   "988207": {
     "chain": "Ecrox Chain",
@@ -112930,7 +113937,7 @@
     "slip44": 1,
     "status": "active",
     "title": "Plume Ethereum L2 Rollup Mainnet",
-    "tvl": 28375005.415390953
+    "tvl": 28773487.454320755
   },
   "98867": {
     "chain": "PLUME Testnet",
@@ -112981,7 +113988,7 @@
     "slip44": 1,
     "status": "active",
     "title": "Plume Sepolia L2 Rollup Testnet",
-    "tvl": 28375005.415390953
+    "tvl": 28773487.454320755
   },
   "98875": {
     "chain": "ETH",
@@ -113876,7 +114883,7 @@
       }
     ],
     "shortName": "bnc",
-    "tvl": 9100804.07913691
+    "tvl": 8043029.506960623
   },
   "9966": {
     "chain": "UXER",
@@ -113912,6 +114919,25 @@
     ],
     "shortName": "uxer",
     "slip44": 1,
+    "tvl": 0
+  },
+  "9969": {
+    "chain": "SNRG",
+    "chainId": 9969,
+    "faucets": [],
+    "icon": "synergy-network",
+    "infoURL": "https://synergy-network.io",
+    "isTestnet": true,
+    "name": "Synergy Testnet",
+    "nativeCurrency": {
+      "decimals": 9,
+      "name": "Testnet Synergy Coin",
+      "symbol": "tSNRG"
+    },
+    "networkId": 9969,
+    "rpc": [],
+    "shortName": "tsnrg",
+    "status": "incubating",
     "tvl": 0
   },
   "997": {
@@ -114021,7 +115047,10 @@
     "chain": "HYPE",
     "chainId": 998,
     "explorers": [],
-    "faucets": [],
+    "faucets": [
+      "https://faucet.chainstack.com/hyperliquid-testnet-faucet",
+      "https://faucet.quicknode.com/hyperliquid"
+    ],
     "features": [
       {
         "name": "EIP155"
@@ -114063,6 +115092,7 @@
       }
     ],
     "shortName": "hype-evm-testnet",
+    "slip44": 1,
     "tvl": 0
   },
   "9980": {
@@ -114843,6 +115873,6 @@
     ],
     "shortName": "zsep",
     "slip44": 1,
-    "tvl": 32278.881837767003
+    "tvl": 29747.12543207877
   }
 }
